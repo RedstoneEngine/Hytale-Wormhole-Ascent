@@ -1,0 +1,207 @@
+{
+	"$NodeId":	"Biome-3260fc76-7c82-4f21-b4eb-6209c7bf558b",
+	"Name":	"Basic",
+	"Terrain":	{
+		"$NodeId":	"Terrain-d139e98b-24e2-4f9d-89c9-4a729dd64a33",
+		"Type":	"DAOTerrain",
+		"Density":	{
+			"$NodeId":	"SumDensityNode-4909d7b2-c2b6-48ff-80f5-c2354347bb0e",
+			"Type":	"Sum",
+			"Skip":	false,
+			"Inputs":	[{
+					"$NodeId":	"ImportedDensityNode-dea42d08-57de-4b58-bbe4-d00ecb87a650",
+					"Type":	"Imported",
+					"Skip":	false,
+					"Name":	"Base_Heightmap"
+				}, {
+					"$NodeId":	"InverterDensityNode-84d0c83e-1a5e-478a-be36-20d98c7bc83e",
+					"Type":	"Inverter",
+					"Skip":	false,
+					"Inputs":	[{
+							"$NodeId":	"BaseHeight.Density-c072effd-9136-4c92-96df-f3e7a5a7b810",
+							"Type":	"BaseHeight",
+							"Skip":	false,
+							"BaseHeightName":	"Base",
+							"Distance":	true
+						}]
+				}]
+		}
+	},
+	"MaterialProvider":	{
+		"$NodeId":	"SolidityMaterialProvider-05b12f15-afeb-41e5-af35-4a0da24f333d",
+		"Type":	"Solidity",
+		"Solid":	{
+			"$NodeId":	"QueueMaterialProvider-70980777-0518-49ea-8706-f085e390e9be",
+			"Type":	"Queue",
+			"Queue":	[{
+					"$NodeId":	"ConstantMaterialProvider-9c082a64-b9c6-413d-aea9-629511a9733a",
+					"Type":	"Constant",
+					"Material":	{
+						"$NodeId":	"Material-498b4368-4c61-4228-9e66-f444e43e02ac",
+						"Solid":	"Rock_Calcite_Cobble",
+						"SolidBottomUp":	false
+					}
+				}]
+		},
+		"Empty":	{
+			"$NodeId":	"QueueMaterialProvider-b76f65c1-a1a9-4c9b-84da-847d6d46ce72",
+			"Type":	"Queue",
+			"Queue":	[{
+					"$NodeId":	"SimpleHorizontalMaterialProvider-93657dd0-5933-4cbe-8ed5-ba17c0efa5b2",
+					"Type":	"SimpleHorizontal",
+					"TopY":	0,
+					"TopBaseHeight":	"Base",
+					"BottomY":	0,
+					"BottomBaseHeight":	"Bedrock",
+					"Material":	{
+						"$NodeId":	"ConstantMaterialProvider-7021b07b-d1f6-4870-8b61-60aa804ad691",
+						"Type":	"Constant",
+						"Material":	{
+							"$NodeId":	"Material-5790b475-d640-4566-9fe4-f3e50a15ea80",
+							"Fluid":	"Water_Source",
+							"SolidBottomUp":	false
+						}
+					}
+				}, {
+					"$NodeId":	"ConstantMaterialProvider-76a2c075-3a57-4e19-8fe1-515acc55d825",
+					"$Comment":	"REQUIRED",
+					"Type":	"Constant",
+					"Material":	{
+						"$NodeId":	"Material-47ae2456-298f-4289-8630-f7db7c87211c",
+						"Solid":	"Empty",
+						"SolidBottomUp":	false
+					}
+				}]
+		}
+	},
+	"Props":	[],
+	"EnvironmentProvider":	{
+		"$NodeId":	"Constant.EnvironmentProvider-9845b011-ed54-4d02-968a-164d2a7552ba",
+		"Type":	"Constant",
+		"Environment":	"Env_Zone1_Plains"
+	},
+	"TintProvider":	{
+		"$NodeId":	"Constant.TintProvider-32cb3f89-4a41-42de-a90d-8adc5de7339e",
+		"Type":	"Constant",
+		"Color":	"#5b9e28"
+	},
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Biome-3260fc76-7c82-4f21-b4eb-6209c7bf558b":	{
+				"$Position":	{
+					"$x":	-4228,
+					"$y":	-4226
+				},
+				"$Title":	"[ROOT] Biome"
+			},
+			"Terrain-d139e98b-24e2-4f9d-89c9-4a729dd64a33":	{
+				"$Position":	{
+					"$x":	-3366,
+					"$y":	-4882
+				}
+			},
+			"SumDensityNode-4909d7b2-c2b6-48ff-80f5-c2354347bb0e":	{
+				"$Position":	{
+					"$x":	-2862,
+					"$y":	-5137
+				}
+			},
+			"ImportedDensityNode-dea42d08-57de-4b58-bbe4-d00ecb87a650":	{
+				"$Position":	{
+					"$x":	-1914,
+					"$y":	-5206
+				}
+			},
+			"InverterDensityNode-84d0c83e-1a5e-478a-be36-20d98c7bc83e":	{
+				"$Position":	{
+					"$x":	-1977,
+					"$y":	-4754
+				}
+			},
+			"BaseHeight.Density-c072effd-9136-4c92-96df-f3e7a5a7b810":	{
+				"$Position":	{
+					"$x":	-1146,
+					"$y":	-4837
+				}
+			},
+			"SolidityMaterialProvider-05b12f15-afeb-41e5-af35-4a0da24f333d":	{
+				"$Position":	{
+					"$x":	-3434,
+					"$y":	-4060
+				}
+			},
+			"QueueMaterialProvider-70980777-0518-49ea-8706-f085e390e9be":	{
+				"$Position":	{
+					"$x":	-2735,
+					"$y":	-4075
+				}
+			},
+			"ConstantMaterialProvider-9c082a64-b9c6-413d-aea9-629511a9733a":	{
+				"$Position":	{
+					"$x":	-2095,
+					"$y":	-4064
+				}
+			},
+			"Material-498b4368-4c61-4228-9e66-f444e43e02ac":	{
+				"$Position":	{
+					"$x":	-1452,
+					"$y":	-4072
+				}
+			},
+			"QueueMaterialProvider-b76f65c1-a1a9-4c9b-84da-847d6d46ce72":	{
+				"$Position":	{
+					"$x":	-2763,
+					"$y":	-3479
+				}
+			},
+			"SimpleHorizontalMaterialProvider-93657dd0-5933-4cbe-8ed5-ba17c0efa5b2":	{
+				"$Position":	{
+					"$x":	-2085,
+					"$y":	-3534
+				}
+			},
+			"ConstantMaterialProvider-7021b07b-d1f6-4870-8b61-60aa804ad691":	{
+				"$Position":	{
+					"$x":	-1398,
+					"$y":	-3524
+				}
+			},
+			"Material-5790b475-d640-4566-9fe4-f3e50a15ea80":	{
+				"$Position":	{
+					"$x":	-712,
+					"$y":	-3524
+				}
+			},
+			"ConstantMaterialProvider-76a2c075-3a57-4e19-8fe1-515acc55d825":	{
+				"$Position":	{
+					"$x":	-2022,
+					"$y":	-2994
+				}
+			},
+			"Material-47ae2456-298f-4289-8630-f7db7c87211c":	{
+				"$Position":	{
+					"$x":	-1379,
+					"$y":	-2989
+				}
+			},
+			"Constant.EnvironmentProvider-9845b011-ed54-4d02-968a-164d2a7552ba":	{
+				"$Position":	{
+					"$x":	-3336,
+					"$y":	-2918
+				}
+			},
+			"Constant.TintProvider-32cb3f89-4a41-42de-a90d-8adc5de7339e":	{
+				"$Position":	{
+					"$x":	-3329,
+					"$y":	-2706
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Biome"
+	}
+}

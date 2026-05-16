@@ -1,0 +1,99 @@
+{
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 7,
+      "Color": "#ffffff00"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 7,
+      "Color": "#ffffff00"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 5,
+      "Color": "#00000000"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 7,
+      "Color": "#ffffff"
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000"
+    }
+  ],
+  "MoonColors": [
+    {
+      "Hour": 5,
+      "Color": "#00000000"
+    }
+  ],
+  "MoonGlowColors": [
+    {
+      "Hour": 5,
+      "Color": "#00000000"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 5,
+      "Color": "#00000000"
+    }
+  ],
+  "FogDistance": [
+    -400,
+    300
+  ],
+  "ColorFilters": null,
+  "FogDensities": [
+    {
+      "Hour": 7,
+      "Value": 0
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 7,
+      "Value": 0
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000"
+    }
+  ],
+  "FogOptions": {
+    "EffectiveViewDistanceMultiplier": 100,
+    "FogHeightCameraFixed": 0
+  },
+  "ScreenEffectColors": null,
+  "SunScales": [
+    {
+      "Hour": 5,
+      "Value": 0
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 5,
+      "Value": 0
+    }
+  ],
+  "Particle": {
+    "SystemId": "Butterflies_GS",
+    "Color": "#81a7ff"
+  }
+}

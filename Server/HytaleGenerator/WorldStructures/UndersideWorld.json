@@ -1,0 +1,51 @@
+{
+  "Type": "NoiseRange",
+  "DefaultBiome": "UndersideBiome",
+  "DefaultTransitionDistance": 2,
+  "MaxBiomeEdgeDistance": 2,
+  "Density": {
+    "Type": "Constant"
+  },
+  "SpawnPositions": {
+    "Type": "Imported",
+    "Name": "Spawns"
+  },
+  "Framework": [
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base",
+          "Value": 100
+        },
+        {
+          "Name": "Top",
+          "Value": 319
+        },
+        {
+          "Name": "Bottom",
+          "Value": 0
+        }
+      ]
+    },
+    {
+      "Type": "Positions",
+      "Entries": [
+        {
+          "Name": "Spawns",
+          "Positions": {
+            "Type": "List",
+            "ExportAs": "Spawns",
+            "Positions": [
+              {
+                "X": 150,
+                "Y": 250,
+                "Z": 150
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

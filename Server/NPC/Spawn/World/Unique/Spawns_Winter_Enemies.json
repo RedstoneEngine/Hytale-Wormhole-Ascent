@@ -1,0 +1,17 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter"
+  ],
+  "NPCs": [
+    {
+      "Id": "Bear_Polar",
+      "Weight": 2,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Wolf_White",
+      "Weight": 2,
+      "SpawnBlockSet": "Winter_Ground"
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 3,
+  "anchorY": 6,
+  "anchorZ": 1,
+  "blocks": [
+    {
+      "x": 1,
+      "y": 4,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "name": "Furniture_Crude_Bed",
+      "filler": 992,
+      "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "name": "Furniture_Crude_Bed",
+      "components": {
+        "Components": {
+          "RespawnBlock": {}
+        }
+      },
+      "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 2,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "name": "Block_Spawner_Block",
+      "components": {
+        "Components": {
+          "PlacedByInteraction": {
+            "WhoPlacedUuid": {
+              "$binary": "zztmg5obQFi/JqAVIB+pAQ==",
+              "$type": "04"
+            }
+          },
+          "BlockSpawner": {
+            "BlockSpawnerId": "Winter_Tent_Wood"
+          }
+        }
+      },
+      "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": 7,
+      "z": 3,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": -2,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": -2,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 1,
+      "name": "Empty"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 1,
+      "name": "Empty"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 1,
+      "name": "Cloth_Roof_Leather_Flat"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 2,
+      "name": "Empty"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 2,
+      "name": "Empty"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 2,
+      "name": "Cloth_Roof_Leather_Flat"
+    },
+    {
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 3,
+      "y": 6,
+      "z": 3,
+      "name": "Wood_Hardwood_Beam"
+    },
+    {
+      "x": 3,
+      "y": 7,
+      "z": 3,
+      "name": "Wood_Hardwood_Beam"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "z": 3,
+      "name": "Cloth_Roof_Leather_Flat"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": -2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": -1,
+      "name": "Light_Block"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 0,
+      "name": "Light_Block"
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 1,
+      "name": "Soil_Snow",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 1,
+      "name": "Wood_Sticks"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 1,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 2,
+      "name": "Empty"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 2,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 3,
+      "name": "Soil_Snow",
+      "support": 15
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 3,
+      "name": "Rubble_Stone_Medium"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 3,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": -1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 0,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 1,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 1,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 2,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 3,
+      "name": "Soil_Snow"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 3,
+      "name": "Cloth_Roof_Leather",
+      "rotation": 1
+    }
+  ]
+}

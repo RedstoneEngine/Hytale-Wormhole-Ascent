@@ -1,0 +1,50 @@
+{
+  "NPCs": [
+    {
+      "Id": "Rex_Cave",
+      "Weight": 1,
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Toad_Rhino",
+      "Weight": 1,
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Crocodile",
+      "Weight": 4,
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Fen_Stalker",
+      "Weight": 4,
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Raptor_Cave",
+      "Weight": 1,
+      "Flock": "Pack_Small",
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Weight": 4,
+      "Id": "Snake_Marsh",
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Skrill",
+      "Weight": 4,
+      "Flock": "Pack_Small",
+      "SpawnBlockSet": "Ancient_Ground"
+    },
+    {
+      "Id": "Frog_Green",
+      "Weight": 6,
+      "SpawnBlockSet": "Ancient_Ground"
+    }
+  ],
+  "Environments": [
+    "Env_Wormhole_Ancient",
+    "Env_Wormhole_Ancient_Ground"
+  ]
+}

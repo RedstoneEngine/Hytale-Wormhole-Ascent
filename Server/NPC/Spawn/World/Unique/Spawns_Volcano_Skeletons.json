@@ -1,0 +1,42 @@
+{
+  "Environments": [
+    "Env_Wormhole_Volcano_Upper"
+  ],
+  "NPCs": [
+    {
+      "Id": "Skeleton_Burnt_Knight",
+      "Weight": 5,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Skeleton_Burnt_Lancer",
+      "Weight": 5,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Skeleton_Burnt_Soldier",
+      "Weight": 5,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Skeleton_Burnt_Archer",
+      "Weight": 3,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Skeleton_Burnt_Gunner",
+      "Weight": 3,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Weight": 0.25,
+      "Id": "Skeleton_Burnt_Alchemist",
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Skeleton_Burnt_Praetorian",
+      "Weight": 0.25,
+      "SpawnBlockSet": "Volcano_All"
+    }
+  ]
+}

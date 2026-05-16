@@ -1,0 +1,309 @@
+{
+	"$NodeId":	"Biome-3260fc76-7c82-4f21-b4eb-6209c7bf558b",
+	"Name":	"Basic",
+	"Terrain":	{
+		"$NodeId":	"Terrain-d139e98b-24e2-4f9d-89c9-4a729dd64a33",
+		"Type":	"DAOTerrain",
+		"Density":	{
+			"$NodeId":	"SumDensityNode-4909d7b2-c2b6-48ff-80f5-c2354347bb0e",
+			"Type":	"Sum",
+			"Skip":	false,
+			"Inputs":	[{
+					"$NodeId":	"ImportedDensityNode-dea42d08-57de-4b58-bbe4-d00ecb87a650",
+					"Type":	"Imported",
+					"Skip":	false,
+					"Name":	"Base_Heightmap"
+				}, {
+					"$NodeId":	"InverterDensityNode-84d0c83e-1a5e-478a-be36-20d98c7bc83e",
+					"Type":	"Inverter",
+					"Skip":	false,
+					"Inputs":	[{
+							"$NodeId":	"BaseHeight.Density-c072effd-9136-4c92-96df-f3e7a5a7b810",
+							"Type":	"BaseHeight",
+							"Skip":	false,
+							"BaseHeightName":	"Base",
+							"Distance":	true
+						}]
+				}]
+		}
+	},
+	"MaterialProvider":	{
+		"$NodeId":	"SolidityMaterialProvider-05b12f15-afeb-41e5-af35-4a0da24f333d",
+		"Type":	"Solidity",
+		"Solid":	{
+			"$NodeId":	"QueueMaterialProvider-70980777-0518-49ea-8706-f085e390e9be",
+			"Type":	"Queue",
+			"Queue":	[{
+					"$NodeId":	"ConstantMaterialProvider-9c082a64-b9c6-413d-aea9-629511a9733a",
+					"Type":	"Constant",
+					"Material":	{
+						"$NodeId":	"Material-498b4368-4c61-4228-9e66-f444e43e02ac",
+						"Solid":	"Rock_Aqua_Cobble",
+						"SolidBottomUp":	false
+					}
+				}]
+		},
+		"Empty":	{
+			"$NodeId":	"QueueMaterialProvider-b76f65c1-a1a9-4c9b-84da-847d6d46ce72",
+			"Type":	"Queue",
+			"Queue":	[{
+					"$NodeId":	"SimpleHorizontalMaterialProvider-93657dd0-5933-4cbe-8ed5-ba17c0efa5b2",
+					"Type":	"SimpleHorizontal",
+					"TopY":	0,
+					"TopBaseHeight":	"Base",
+					"BottomY":	0,
+					"BottomBaseHeight":	"Bedrock",
+					"Material":	{
+						"$NodeId":	"ConstantMaterialProvider-7021b07b-d1f6-4870-8b61-60aa804ad691",
+						"Type":	"Constant",
+						"Material":	{
+							"$NodeId":	"Material-5790b475-d640-4566-9fe4-f3e50a15ea80",
+							"Fluid":	"Water_Source",
+							"SolidBottomUp":	false
+						}
+					}
+				}, {
+					"$NodeId":	"ConstantMaterialProvider-76a2c075-3a57-4e19-8fe1-515acc55d825",
+					"$Comment":	"REQUIRED",
+					"Type":	"Constant",
+					"Material":	{
+						"$NodeId":	"Material-47ae2456-298f-4289-8630-f7db7c87211c",
+						"Solid":	"Empty",
+						"SolidBottomUp":	false
+					}
+				}]
+		}
+	},
+	"Props":	[],
+	"EnvironmentProvider":	{
+		"$NodeId":	"DensityDelimited.EnvironmentProvider-a25fe84d-fdf0-41b2-b45a-76ad1537fbaa",
+		"Type":	"DensityDelimited",
+		"Density":	{
+			"$NodeId":	"ImportedDensityNode-5e16b40e-05f7-46c2-bb88-ee9cd2f842d4",
+			"Type":	"Imported",
+			"Skip":	false,
+			"Name":	"Base_Temperature"
+		},
+		"Delimiters":	[{
+				"$NodeId":	"Delimiter.DensityDelimited.EnvironmentProvider-689464b4-e566-429a-a7a4-3bc9658e65a9",
+				"Environment":	{
+					"$NodeId":	"Constant.EnvironmentProvider-83a9679d-9260-463c-99ab-4d9310a3e0b0",
+					"Type":	"Constant",
+					"Environment":	"Env_Zone0_Cold"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-7e46614f-aad3-4c94-8436-8aefe572b003",
+					"MinInclusive":	-1,
+					"MaxExclusive":	-0.333
+				}
+			}, {
+				"$NodeId":	"Delimiter.DensityDelimited.EnvironmentProvider-3091b811-ba8b-4c2c-9fac-16c45ca3a841",
+				"Environment":	{
+					"$NodeId":	"Constant.EnvironmentProvider-e2238034-2d92-4f8b-896a-a93b83a12608",
+					"Type":	"Constant",
+					"Environment":	"Env_Zone0_Temperate"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-9b5fecaf-5f17-4463-98c6-94f487d7d275",
+					"MinInclusive":	-0.333,
+					"MaxExclusive":	0.333
+				}
+			}, {
+				"$NodeId":	"Delimiter.DensityDelimited.EnvironmentProvider-255a633f-8141-46bb-8b5e-fbeea78a1562",
+				"Environment":	{
+					"$NodeId":	"Constant.EnvironmentProvider-34f0c349-7989-4ea9-b14c-b47ba2bca7e4",
+					"Type":	"Constant",
+					"Environment":	"Env_Zone0_Warm"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-ac152cff-3a15-4227-83f7-f5b77c71239f",
+					"MinInclusive":	0.333,
+					"MaxExclusive":	1
+				}
+			}]
+	},
+	"TintProvider":	{
+		"$NodeId":	"Constant.TintProvider-32cb3f89-4a41-42de-a90d-8adc5de7339e",
+		"Type":	"Constant",
+		"Color":	"#5b9e28"
+	},
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Biome-3260fc76-7c82-4f21-b4eb-6209c7bf558b":	{
+				"$Position":	{
+					"$x":	-4228,
+					"$y":	-4226
+				},
+				"$Title":	"[ROOT] Biome"
+			},
+			"Terrain-d139e98b-24e2-4f9d-89c9-4a729dd64a33":	{
+				"$Position":	{
+					"$x":	-3366,
+					"$y":	-4882
+				}
+			},
+			"SumDensityNode-4909d7b2-c2b6-48ff-80f5-c2354347bb0e":	{
+				"$Position":	{
+					"$x":	-3041,
+					"$y":	-5073
+				}
+			},
+			"ImportedDensityNode-dea42d08-57de-4b58-bbe4-d00ecb87a650":	{
+				"$Position":	{
+					"$x":	-2093,
+					"$y":	-5142
+				}
+			},
+			"InverterDensityNode-84d0c83e-1a5e-478a-be36-20d98c7bc83e":	{
+				"$Position":	{
+					"$x":	-2156,
+					"$y":	-4690
+				}
+			},
+			"BaseHeight.Density-c072effd-9136-4c92-96df-f3e7a5a7b810":	{
+				"$Position":	{
+					"$x":	-1325,
+					"$y":	-4773
+				}
+			},
+			"SolidityMaterialProvider-05b12f15-afeb-41e5-af35-4a0da24f333d":	{
+				"$Position":	{
+					"$x":	-3434,
+					"$y":	-4060
+				}
+			},
+			"QueueMaterialProvider-70980777-0518-49ea-8706-f085e390e9be":	{
+				"$Position":	{
+					"$x":	-2735,
+					"$y":	-4075
+				}
+			},
+			"ConstantMaterialProvider-9c082a64-b9c6-413d-aea9-629511a9733a":	{
+				"$Position":	{
+					"$x":	-2095,
+					"$y":	-4064
+				}
+			},
+			"Material-498b4368-4c61-4228-9e66-f444e43e02ac":	{
+				"$Position":	{
+					"$x":	-1452,
+					"$y":	-4072
+				}
+			},
+			"QueueMaterialProvider-b76f65c1-a1a9-4c9b-84da-847d6d46ce72":	{
+				"$Position":	{
+					"$x":	-2763,
+					"$y":	-3479
+				}
+			},
+			"SimpleHorizontalMaterialProvider-93657dd0-5933-4cbe-8ed5-ba17c0efa5b2":	{
+				"$Position":	{
+					"$x":	-2085,
+					"$y":	-3534
+				}
+			},
+			"ConstantMaterialProvider-7021b07b-d1f6-4870-8b61-60aa804ad691":	{
+				"$Position":	{
+					"$x":	-1398,
+					"$y":	-3524
+				}
+			},
+			"Material-5790b475-d640-4566-9fe4-f3e50a15ea80":	{
+				"$Position":	{
+					"$x":	-712,
+					"$y":	-3524
+				}
+			},
+			"ConstantMaterialProvider-76a2c075-3a57-4e19-8fe1-515acc55d825":	{
+				"$Position":	{
+					"$x":	-2022,
+					"$y":	-2994
+				}
+			},
+			"Material-47ae2456-298f-4289-8630-f7db7c87211c":	{
+				"$Position":	{
+					"$x":	-1379,
+					"$y":	-2989
+				}
+			},
+			"Constant.TintProvider-32cb3f89-4a41-42de-a90d-8adc5de7339e":	{
+				"$Position":	{
+					"$x":	-3798,
+					"$y":	-2570
+				}
+			},
+			"DensityDelimited.EnvironmentProvider-a25fe84d-fdf0-41b2-b45a-76ad1537fbaa":	{
+				"$Position":	{
+					"$x":	-3497,
+					"$y":	-2835
+				}
+			},
+			"ImportedDensityNode-5e16b40e-05f7-46c2-bb88-ee9cd2f842d4":	{
+				"$Position":	{
+					"$x":	-2778,
+					"$y":	-2951
+				}
+			},
+			"Delimiter.DensityDelimited.EnvironmentProvider-689464b4-e566-429a-a7a4-3bc9658e65a9":	{
+				"$Position":	{
+					"$x":	-2761,
+					"$y":	-2601
+				}
+			},
+			"Decimal.Range-7e46614f-aad3-4c94-8436-8aefe572b003":	{
+				"$Position":	{
+					"$x":	-2479,
+					"$y":	-2373
+				}
+			},
+			"Constant.EnvironmentProvider-83a9679d-9260-463c-99ab-4d9310a3e0b0":	{
+				"$Position":	{
+					"$x":	-2471,
+					"$y":	-2604
+				}
+			},
+			"Delimiter.DensityDelimited.EnvironmentProvider-3091b811-ba8b-4c2c-9fac-16c45ca3a841":	{
+				"$Position":	{
+					"$x":	-2720,
+					"$y":	-2152
+				}
+			},
+			"Constant.EnvironmentProvider-e2238034-2d92-4f8b-896a-a93b83a12608":	{
+				"$Position":	{
+					"$x":	-2430,
+					"$y":	-2155
+				}
+			},
+			"Decimal.Range-9b5fecaf-5f17-4463-98c6-94f487d7d275":	{
+				"$Position":	{
+					"$x":	-2438,
+					"$y":	-1924
+				}
+			},
+			"Delimiter.DensityDelimited.EnvironmentProvider-255a633f-8141-46bb-8b5e-fbeea78a1562":	{
+				"$Position":	{
+					"$x":	-2722,
+					"$y":	-1696
+				}
+			},
+			"Constant.EnvironmentProvider-34f0c349-7989-4ea9-b14c-b47ba2bca7e4":	{
+				"$Position":	{
+					"$x":	-2432,
+					"$y":	-1699
+				}
+			},
+			"Decimal.Range-ac152cff-3a15-4227-83f7-f5b77c71239f":	{
+				"$Position":	{
+					"$x":	-2440,
+					"$y":	-1468
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Biome"
+	}
+}

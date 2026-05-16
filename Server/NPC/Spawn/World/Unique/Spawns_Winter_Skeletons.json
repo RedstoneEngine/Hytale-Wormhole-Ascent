@@ -1,0 +1,31 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter"
+  ],
+  "NPCs": [
+    {
+      "Id": "Skeleton_Frost_Fighter",
+      "Weight": 7,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Skeleton_Frost_Knight",
+      "Weight": 5,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Skeleton_Frost_Archer",
+      "Weight": 3,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Skeleton_Frost_Archmage",
+      "Weight": 1,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Skeleton_Frost_Ranger",
+      "Weight": 0.5
+    }
+  ]
+}

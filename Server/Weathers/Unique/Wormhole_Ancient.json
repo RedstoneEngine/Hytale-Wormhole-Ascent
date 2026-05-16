@@ -1,0 +1,72 @@
+{
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 7,
+      "Color": "#34551aff"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 7,
+      "Color": "#34551aff"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 7,
+      "Color": "#34551a00"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 7,
+      "Color": "#34551a"
+    }
+  ],
+  "SunColors": null,
+  "MoonColors": null,
+  "MoonGlowColors": null,
+  "SunGlowColors": null,
+  "FogDistance": [
+    -1000,
+    650
+  ],
+  "ColorFilters": null,
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 7,
+      "Value": 2
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 7,
+      "Value": 0.15
+    }
+  ],
+  "Particle": {
+    "SystemId": "Leaves_Oak_Wind"
+  },
+  "FogOptions": {
+    "EffectiveViewDistanceMultiplier": 100
+  },
+  "ScreenEffectColors": null,
+  "SunlightColors": null
+}

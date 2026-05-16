@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "World Portal",
+    "Description": ""
+  },
+  "BlockType": {
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "HubPortal",
+            "WorldName": "Overworld_World",
+            "InstanceTemplate": "Overworld"
+          }
+        ]
+      }
+    },
+    "Light": {
+      "Color": "#999"
+    },
+    "DrawType": "Empty"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "Parent": "Wormhole_Portal_Block"
+}

@@ -1,0 +1,228 @@
+{
+  "Type": "NoiseRange",
+  "DefaultBiome": "P_Terrain",
+  "MaxBiomeEdgeDistance": 16,
+  "DefaultTransitionDistance": 2,
+  "Density": {
+    "Type": "Imported",
+    "Name": "My_Base_Terrain"
+  },
+  "Biomes": [
+    {
+      "Biome": "Frozen_Ocean",
+      "Min": 0,
+      "Max": 9
+    },
+    {
+      "Min": 27,
+      "Max": 36,
+      "Biome": "Frozen_River"
+    },
+    {
+      "Min": 55,
+      "Max": 57,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Biome": "Rocky_Shore",
+      "Min": 58,
+      "Max": 60
+    },
+    {
+      "Min": 61,
+      "Max": 63,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 64,
+      "Max": 66,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 67,
+      "Max": 69,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 70,
+      "Max": 72,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 73,
+      "Max": 75,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 76,
+      "Max": 78,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 79,
+      "Max": 81,
+      "Biome": "Rocky_Shore"
+    },
+    {
+      "Min": 54,
+      "Max": 63,
+      "Biome": "Frozen_Coast"
+    },
+    {
+      "Biome": "Snowy_Plains",
+      "Min": 135,
+      "Max": 138
+    },
+    {
+      "Biome": "Snowy_Plains",
+      "Min": 138,
+      "Max": 141
+    },
+    {
+      "Min": 141,
+      "Max": 144,
+      "Biome": "Taiga"
+    },
+    {
+      "Biome": "Plains",
+      "Min": 144,
+      "Max": 147
+    },
+    {
+      "Min": 147,
+      "Max": 150,
+      "Biome": "Forest"
+    },
+    {
+      "Biome": "Forest",
+      "Min": 150,
+      "Max": 153
+    },
+    {
+      "Biome": "Desert",
+      "Min": 153,
+      "Max": 156
+    },
+    {
+      "Biome": "Savanna",
+      "Min": 156,
+      "Max": 159
+    },
+    {
+      "Min": 159,
+      "Max": 162,
+      "Biome": "Forest"
+    },
+    {
+      "Biome": "P_Ocean",
+      "Min": 0,
+      "Max": 27
+    },
+    {
+      "Biome": "P_River",
+      "Min": 27,
+      "Max": 54
+    },
+    {
+      "Biome": "P_Coast",
+      "Min": 54,
+      "Max": 81
+    },
+    {
+      "Biome": "P_Peaks",
+      "Min": 81,
+      "Max": 108
+    },
+    {
+      "Biome": "Plains",
+      "Min": 108,
+      "Max": 135
+    },
+    {
+      "Min": -1,
+      "Max": -0.001,
+      "Biome": "Overworld_Volcano"
+    }
+  ],
+  "Framework": [
+    {
+      "Type": "Positions",
+      "Entries": [
+        {
+          "Name": "Spawns_VolcanoOverworld",
+          "Positions": {
+            "Type": "FieldFunction",
+            "Delimiters": [
+              {
+                "Min": 15,
+                "Max": 18
+              }
+            ],
+            "FieldFunction": {
+              "Type": "YOverride",
+              "Inputs": [
+                {
+                  "Type": "Distance",
+                  "Curve": {
+                    "Type": "Manual",
+                    "Points": [
+                      {},
+                      {
+                        "In": 100,
+                        "Out": 100
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "Positions": {
+              "Type": "Bound",
+              "Bounds": {
+                "PointA": {
+                  "X": -20,
+                  "Z": -20,
+                  "Y": 200
+                },
+                "PointB": {
+                  "X": 20,
+                  "Y": 210,
+                  "Z": 20
+                }
+              },
+              "Positions": {
+                "Type": "Mesh2D",
+                "PointGenerator": {
+                  "Type": "Mesh",
+                  "ScaleX": 5,
+                  "ScaleY": 5,
+                  "ScaleZ": 5,
+                  "Jitter": 0.4
+                },
+                "PointsY": 205
+              }
+            },
+            "ExportAs": "Spawns_VolcanoOverworld"
+          }
+        }
+      ]
+    },
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base",
+          "Value": 100
+        },
+        {
+          "Name": "Bedrock",
+          "Value": 0
+        }
+      ]
+    }
+  ],
+  "SpawnPositions": {
+    "Type": "Imported",
+    "Name": "Spawns_VolcanoOverworld"
+  }
+}

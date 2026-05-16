@@ -1,0 +1,17 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Rex_Cave",
+      "RealtimeRespawnTime": 60,
+      "Weight": 100
+    },
+    {
+      "Name": "Toad_Rhino",
+      "RealtimeRespawnTime": 60,
+      "Weight": 100
+    }
+  ],
+  "DeactivationDistance": 150,
+  "RealtimeRespawn": true
+}

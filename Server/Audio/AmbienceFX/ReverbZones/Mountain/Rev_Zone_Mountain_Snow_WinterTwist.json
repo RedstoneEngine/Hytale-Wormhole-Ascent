@@ -1,0 +1,15 @@
+{
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Mountain_Snow",
+    "IsInstant": false
+  },
+  "Conditions": {
+    "EnvironmentIds": [
+      "Env_Wormhole_Winter_Center",
+      "Env_Wormhole_Winter_Ground",
+      "Env_Wormhole_Winter_Wall",
+      "Env_Wormhole_Winter",
+      "Env_Wormhole_Winter_Outer"
+    ]
+  }
+}

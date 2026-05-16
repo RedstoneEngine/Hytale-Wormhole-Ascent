@@ -1,0 +1,24 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter_Outer"
+  ],
+  "NPCs": [
+    {
+      "Id": "Deer_Doe",
+      "Weight": 1,
+      "SpawnBlockSet": "Winter_Ground",
+      "Flock": "Group_Small"
+    },
+    {
+      "Id": "Bunny",
+      "Weight": 5,
+      "SpawnBlockSet": "Winter_Ground",
+      "Flock": "Group_Small"
+    },
+    {
+      "Id": "Bat_Ice",
+      "Weight": 1,
+      "SpawnBlockSet": "Winter_Flying"
+    }
+  ]
+}

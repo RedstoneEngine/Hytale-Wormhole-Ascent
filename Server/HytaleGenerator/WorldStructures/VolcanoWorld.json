@@ -1,0 +1,94 @@
+{
+  "Type": "NoiseRange",
+  "DefaultBiome": "Volcano",
+  "DefaultTransitionDistance": 2,
+  "MaxBiomeEdgeDistance": 2,
+  "Density": {
+    "Type": "Constant"
+  },
+  "SpawnPositions": {
+    "Type": "Imported",
+    "Name": "Spawns_Volcano"
+  },
+  "Framework": [
+    {
+      "Type": "Positions",
+      "Entries": [
+        {
+          "Name": "Spawns_Volcano",
+          "Positions": {
+            "Type": "FieldFunction",
+            "Delimiters": [
+              {
+                "Min": 70,
+                "Max": 75
+              }
+            ],
+            "FieldFunction": {
+              "Type": "YOverride",
+              "Inputs": [
+                {
+                  "Type": "Distance",
+                  "Curve": {
+                    "Type": "Manual",
+                    "Points": [
+                      {},
+                      {
+                        "In": 100,
+                        "Out": 100
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "Positions": {
+              "Type": "Bound",
+              "Bounds": {
+                "PointA": {
+                  "X": -80,
+                  "Z": -80,
+                  "Y": 10
+                },
+                "PointB": {
+                  "X": 80,
+                  "Y": 20,
+                  "Z": 80
+                }
+              },
+              "Positions": {
+                "Type": "Mesh2D",
+                "PointGenerator": {
+                  "Type": "Mesh",
+                  "ScaleX": 5,
+                  "ScaleY": 5,
+                  "ScaleZ": 5,
+                  "Jitter": 0.4
+                },
+                "PointsY": 17
+              }
+            },
+            "ExportAs": "Spawns_Volcano"
+          }
+        }
+      ]
+    },
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base",
+          "Value": 100
+        },
+        {
+          "Name": "Top",
+          "Value": 319
+        },
+        {
+          "Name": "Bottom",
+          "Value": 0
+        }
+      ]
+    }
+  ]
+}

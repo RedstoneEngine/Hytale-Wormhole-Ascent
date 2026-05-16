@@ -1,0 +1,11 @@
+{
+  "IncludeBlockTypes": [
+    "Soil_Grass_Deep_Full",
+    "Soil_Grass_Dry_Full",
+    "Soil_Gravel_Mossy",
+    "Soil_Dirt_Lush",
+    "Soil_Pathway",
+    "Ore_Thorium_Mud_Cracked",
+    "Soil_Gravel"
+  ]
+}

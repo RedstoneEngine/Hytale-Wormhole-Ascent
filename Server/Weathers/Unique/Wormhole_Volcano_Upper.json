@@ -1,0 +1,90 @@
+{
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 7,
+      "Color": "#1f1f1fff"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 7,
+      "Color": "#1f1f1fff"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 7,
+      "Color": "#00000000"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 7,
+      "Color": "#1f1f1f"
+    }
+  ],
+  "SunColors": null,
+  "MoonColors": null,
+  "MoonGlowColors": null,
+  "SunGlowColors": null,
+  "FogDistance": [
+    -300,
+    150
+  ],
+  "ColorFilters": null,
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "FogOptions": {
+    "EffectiveViewDistanceMultiplier": 100
+  },
+  "Particle": {
+    "SystemId": "Ash_Storm"
+  },
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Fluffy_Base.png",
+      "Speeds": [
+        {
+          "Hour": 12,
+          "Value": 1
+        }
+      ],
+      "Colors": [
+        {
+          "Hour": 12,
+          "Color": "#353535ff"
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Storm_Base.png",
+      "Speeds": [
+        {
+          "Hour": 12,
+          "Value": 0.2
+        }
+      ],
+      "Colors": [
+        {
+          "Hour": 12,
+          "Color": "#aaaaaaff"
+        }
+      ]
+    }
+  ]
+}

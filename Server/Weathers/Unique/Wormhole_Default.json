@@ -1,0 +1,55 @@
+{
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 7,
+      "Color": "rgba(#077ddd, 1)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 7,
+      "Color": "#077dddff"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 7,
+      "Color": "#ffffff00"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 7,
+      "Color": "#8fd8f8"
+    }
+  ],
+  "SunColors": null,
+  "MoonColors": null,
+  "MoonGlowColors": null,
+  "SunGlowColors": null,
+  "FogDistance": [
+    -96,
+    2048
+  ],
+  "ColorFilters": null,
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 0
+    }
+  ],
+  "FogOptions": {
+    "EffectiveViewDistanceMultiplier": 100
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter_Center"
+  ],
+  "NPCs": [
+    {
+      "Id": "Frostgill",
+      "Weight": 1,
+      "SpawnFluidTag": "Water"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Plant_Crop_Mushroom_Flatcap_Green.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Plant_Crop_Mushroom_Flatcap_Green.png",
+  "Categories": [
+    "Blocks.Plants"
+  ],
+  "Consumable": false,
+  "BlockType": {
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Foliage/Plants/Mushroom_Flat.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Foliage/Plants/Mushroom_Flat_White.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Plant",
+    "Light": {
+      "Color": "#575"
+    },
+    "Flags": {
+      "IsStackable": false
+    },
+    "RandomRotation": "YawStep1",
+    "Gathering": {
+      "Harvest": {},
+      "Soft": {}
+    },
+    "Farming": {
+      "Stages": {
+        "Default": [
+          {
+            "Type": "Prefab",
+            "Prefabs": [
+              {
+                "Weight": 1,
+                "Path": "Unique/Default_Void/Void_Spawn_Platform"
+              }
+            ],
+            "Duration": {
+              "Max": 1
+            }
+          }
+        ]
+      },
+      "StartingStageSet": "Default"
+    },
+    "BlockParticleSetId": "Dust",
+    "ParticleColor": "#18f59a",
+    "BlockSoundSetId": "Mushroom",
+    "BlockEntity": {
+      "Components": {
+        "FarmingBlock": {
+          "CurrentStageSet": ""
+        }
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    }
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Mushrooms"
+    },
+    {
+      "Id": "Vegetables"
+    }
+  ],
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Translation": [
+      3.1,
+      -10.1
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Plant"
+    ],
+    "Family": [
+      "Crop"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Foliage",
+  "DropOnDeath": true
+}

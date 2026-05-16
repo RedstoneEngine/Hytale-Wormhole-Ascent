@@ -1,0 +1,93 @@
+{
+  "Type": "NoiseRange",
+  "DefaultBiome": "WinterTwist",
+  "DefaultTransitionDistance": 2,
+  "MaxBiomeEdgeDistance": 2,
+  "Density": {
+    "Type": "Constant"
+  },
+  "SpawnPositions": {
+    "Type": "Imported",
+    "Name": "Spawns_WinterTwist"
+  },
+  "Framework": [
+    {
+      "Type": "Positions",
+      "Entries": [
+        {
+          "Name": "Spawns_WinterTwist",
+          "Positions": {
+            "Type": "FieldFunction",
+            "Delimiters": [
+              {
+                "Min": 50,
+                "Max": 52
+              }
+            ],
+            "FieldFunction": {
+              "Type": "YOverride",
+              "Inputs": [
+                {
+                  "Type": "Distance",
+                  "Curve": {
+                    "Type": "Manual",
+                    "Points": [
+                      {},
+                      {
+                        "In": 100,
+                        "Out": 100
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "Positions": {
+              "Type": "Bound",
+              "Bounds": {
+                "PointA": {
+                  "X": -60,
+                  "Z": -60
+                },
+                "PointB": {
+                  "X": 60,
+                  "Y": 15,
+                  "Z": 60
+                }
+              },
+              "Positions": {
+                "Type": "Mesh2D",
+                "PointGenerator": {
+                  "Type": "Mesh",
+                  "ScaleX": 5,
+                  "ScaleY": 5,
+                  "ScaleZ": 5,
+                  "Jitter": 0.4
+                },
+                "PointsY": 7
+              }
+            },
+            "ExportAs": "Spawns_WinterTwist"
+          }
+        }
+      ]
+    },
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base",
+          "Value": 100
+        },
+        {
+          "Name": "Top",
+          "Value": 319
+        },
+        {
+          "Name": "Bottom",
+          "Value": 0
+        }
+      ]
+    }
+  ]
+}

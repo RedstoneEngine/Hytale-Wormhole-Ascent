@@ -1,0 +1,85 @@
+{
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 7,
+      "Color": "#077ddd00"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 7,
+      "Color": "#077ddd00"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 5,
+      "Color": "#00000000"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 7,
+      "Color": "#000000"
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000"
+    }
+  ],
+  "MoonColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000ff"
+    }
+  ],
+  "MoonGlowColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000ff"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000ff"
+    }
+  ],
+  "FogDistance": [
+    0,
+    300
+  ],
+  "ColorFilters": null,
+  "FogDensities": [
+    {
+      "Hour": 7,
+      "Value": 0.5
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 7,
+      "Value": 10
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 5,
+      "Color": "#000000"
+    }
+  ],
+  "FogOptions": {
+    "EffectiveViewDistanceMultiplier": 100
+  },
+  "Particle": {
+    "SystemId": "Magic_Sparks_GS",
+    "Color": "#000000"
+  }
+}

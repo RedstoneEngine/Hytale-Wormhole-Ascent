@@ -1,0 +1,179 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Soil_Snow",
+              "QuantityMin": 2,
+              "QuantityMax": 6
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Rock_Ice",
+              "QuantityMin": 2,
+              "QuantityMax": 6
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Rock_Ice_Permafrost",
+              "QuantityMin": 1,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Soil_Dirt_Cold",
+              "QuantityMin": 3,
+              "QuantityMax": 10
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Wood_Fir_Trunk",
+              "QuantityMin": 10,
+              "QuantityMax": 15
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Rubble_Ice",
+              "QuantityMin": 1,
+              "QuantityMax": 3
+            }
+          }
+        ],
+        "RollsMax": 4,
+        "RollsMin": 0
+      },
+      {
+        "Type": "Choice",
+        "RollsMax": 3,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Weight": 300,
+            "Item": {
+              "ItemId": "Ore_Iron",
+              "QuantityMin": 1,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 150,
+            "Item": {
+              "QuantityMin": 2,
+              "QuantityMax": 5,
+              "ItemId": "Ingredient_Hide_Light"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Survival_Trap_Snapjaw"
+            },
+            "Weight": 50
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Furniture_Crude_Torch",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 50,
+            "Item": {
+              "QuantityMax": 4,
+              "ItemId": "Ingredient_Hide_Medium"
+            }
+          }
+        ],
+        "RollsMin": 0
+      },
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Club_Zombie_Frost_Arm"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Club_Zombie_Frost_Leg"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Spear_Iron"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Sword_Steel_Rusty"
+            },
+            "Weight": 75
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Crossbow_Ancient_Steel"
+            },
+            "Weight": 75
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Chest"
+            },
+            "Weight": 25
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Hands"
+            },
+            "Weight": 25
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Head"
+            },
+            "Weight": 25
+          },
+          {
+            "Type": "Single",
+            "Weight": 25,
+            "Item": {
+              "ItemId": "Armor_Steel_Legs"
+            }
+          },
+          {
+            "Type": "Empty",
+            "Weight": 800
+          }
+        ]
+      }
+    ]
+  }
+}

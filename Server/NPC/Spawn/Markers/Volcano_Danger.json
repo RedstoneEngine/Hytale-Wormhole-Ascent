@@ -1,0 +1,17 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Toad_Rhino_Magma",
+      "RealtimeRespawnTime": 60,
+      "Weight": 100
+    },
+    {
+      "Name": "Skeleton_Burnt_Praetorian",
+      "RealtimeRespawnTime": 60,
+      "Weight": 100
+    }
+  ],
+  "DeactivationDistance": 150,
+  "RealtimeRespawn": true
+}

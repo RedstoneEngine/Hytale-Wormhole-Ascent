@@ -1,0 +1,121 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Wood_Azure_Trunk",
+              "QuantityMin": 10,
+              "QuantityMax": 20
+            },
+            "Weight": 100
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Soil_Needles",
+              "QuantityMin": 2,
+              "QuantityMax": 6
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Rock_Quartzite_Cobble",
+              "QuantityMin": 5,
+              "QuantityMax": 15
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ingredient_Sac_Venom",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            },
+            "Weight": 50
+          }
+        ],
+        "RollsMax": 4,
+        "RollsMin": 0
+      },
+      {
+        "Type": "Choice",
+        "RollsMax": 3,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "QuantityMax": 6,
+              "ItemId": "Plant_Fruit_Berries_Red",
+              "QuantityMin": 4
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 25,
+            "Item": {
+              "ItemId": "Food_Wildmeat_Cooked",
+              "QuantityMin": 2,
+              "QuantityMax": 4
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Plant_Fruit_Azure",
+              "QuantityMin": 4,
+              "QuantityMax": 6
+            }
+          }
+        ],
+        "RollsMin": 1
+      },
+      {
+        "Type": "Choice",
+        "RollsMin": 1,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ore_Copper",
+              "QuantityMin": 3,
+              "QuantityMax": 6
+            },
+            "Weight": 50
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ore_Iron",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 25,
+            "Item": {
+              "ItemId": "Ore_Cobalt",
+              "QuantityMax": 2
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 75,
+            "Item": {
+              "ItemId": "Ingredient_Fabric_Scrap_Shadoweave",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          }
+        ],
+        "RollsMax": 2
+      }
+    ]
+  }
+}

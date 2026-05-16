@@ -1,0 +1,1259 @@
+{
+	"$NodeId":	"Weighted.Assignments-7ebc191a-56e9-4df1-81a1-485ef733165e",
+	"Type":	"Weighted",
+	"ExportAs":	"Forest_Trees",
+	"SkipChance":	0,
+	"Seed":	"Tree_Skip",
+	"WeightedAssignments":	[{
+			"$NodeId":	"Weight.Weighted.Assignments-da1cf80f-8e69-49d9-a7cc-bcb448734bf8",
+			"Weight":	50,
+			"Assignments":	{
+				"$NodeId":	"FieldFunction.Assignments-c6e810ae-0dd8-46a4-92d2-d1152eb938c2",
+				"Type":	"FieldFunction",
+				"ExportAs":	"",
+				"FieldFunction":	{
+					"$NodeId":	"SumDensityNode-7e54e848-d0a4-4b0e-978f-cbce3c99b63e",
+					"Type":	"Sum",
+					"Skip":	false,
+					"Inputs":	[{
+							"$NodeId":	"CurveMapper.Density-5f6c9237-7528-4bfc-b78e-55747758ae04",
+							"Type":	"CurveMapper",
+							"Skip":	false,
+							"Curve":	{
+								"$NodeId":	"ManualCurve-7359329f-4650-495d-9c13-99102c91fe22",
+								"Type":	"Manual",
+								"Points":	[{
+										"$NodeId":	"CurvePoint-8d6c9a10-8fb8-4271-9cde-0a3b54ef1092",
+										"In":	-0.333,
+										"Out":	0.6
+									}, {
+										"$NodeId":	"CurvePoint-7dfac78b-df88-4f44-b829-93614187aab8",
+										"In":	0.333,
+										"Out":	0.75
+									}, {
+										"$NodeId":	"CurvePoint-0555ba55-2ed7-4d40-bc5b-11ea117211d3",
+										"In":	1,
+										"Out":	1
+									}]
+							},
+							"Inputs":	[{
+									"$NodeId":	"ImportedDensityNode-dfd5e103-06ed-4723-865d-72ab12885283",
+									"Type":	"Imported",
+									"Skip":	false,
+									"Name":	"Base_Vegetation"
+								}]
+						}, {
+							"$NodeId":	"MultiplierDensityNode-90e0fc0c-ebeb-4ceb-abe1-5dc8591a5e50",
+							"Type":	"Multiplier",
+							"Skip":	false,
+							"Inputs":	[{
+									"$NodeId":	"SimplexNoise2DDensityNode-768f1bee-0fb8-4191-9a3f-83dbd3be721b",
+									"Type":	"SimplexNoise2D",
+									"Skip":	false,
+									"Lacunarity":	2,
+									"Persistence":	0.5,
+									"Octaves":	2,
+									"Scale":	80,
+									"Seed":	"1235"
+								}, {
+									"$NodeId":	"ConstantDensityNode-ea00baf5-86e7-4959-b064-70a6b62dba29",
+									"Type":	"Constant",
+									"Skip":	false,
+									"Value":	0.1
+								}]
+						}]
+				},
+				"Delimiters":	[{
+						"$NodeId":	"Delimiter.FieldFunction.Assignments-3b83edf3-3a0d-416d-a49b-120ba6e7a8f0",
+						"Max":	0.85,
+						"Min":	0.7,
+						"Assignments":	{
+							"$NodeId":	"Weighted.Assignments-eb835899-bf0a-4583-9321-a647ea8b4432",
+							"Type":	"Weighted",
+							"SkipChance":	0,
+							"Seed":	"A",
+							"WeightedAssignments":	[{
+									"$NodeId":	"Weight.Weighted.Assignments-a4936edc-f746-4e47-8d2e-e3196d3a9235",
+									"Weight":	70,
+									"Assignments":	{
+										"$NodeId":	"Constant.Assignments-af3f9d68-4a95-457a-b3b6-21ff6fc142b9",
+										"Type":	"Constant",
+										"Prop":	{
+											"$NodeId":	"Union.Prop-ed8e23b1-213b-4b28-aee2-7d17135672d4",
+											"Type":	"Union",
+											"Skip":	false,
+											"Props":	[{
+													"$NodeId":	"Prefab.Prop-2486f8c6-b0d6-47b9-b66f-de6fe3437257",
+													"Type":	"Prefab",
+													"Skip":	false,
+													"WeightedPrefabPaths":	[{
+															"$NodeId":	"WeightedPath.Prefab.Prop-a6b42cb8-b33e-4766-bf6d-0a58095cc028",
+															"Path":	"Trees/Oak/Stage_0",
+															"Weight":	60
+														}, {
+															"$NodeId":	"WeightedPath.Prefab.Prop-142e07a1-9c4b-4795-9371-d5432f6ff49a",
+															"Path":	"Trees/Beech/Stage_0",
+															"Weight":	20
+														}],
+													"LegacyPath":	false,
+													"LoadEntities":	true,
+													"Directionality":	{
+														"$NodeId":	"Random.Directionality-f560d6ca-4786-47c3-8db4-a3be9f614f28",
+														"Type":	"Random",
+														"Seed":	"A",
+														"Pattern":	{
+															"$NodeId":	"Floor.Pattern-60788416-e4a9-404d-8c13-b38c6642ba09",
+															"Type":	"Floor",
+															"ExportAs":	"Plains1_OakPattern_Floor_Trees",
+															"Skip":	false,
+															"Origin":	{
+																"$NodeId":	"BlockSet.Pattern-505bba54-f161-4c23-8d7f-c64d74709a34",
+																"Type":	"BlockSet",
+																"Skip":	false,
+																"BlockSet":	{
+																	"$NodeId":	"BlockSet.BlockMask-c7dcb1a0-0c6c-4c4f-b813-3c9bc6b6dea0",
+																	"Inclusive":	true,
+																	"Materials":	[{
+																			"$NodeId":	"Material-43c2c412-b356-4371-9a6f-640c667669d3",
+																			"Solid":	"Empty"
+																		}]
+																}
+															},
+															"Floor":	{
+																"$NodeId":	"BlockSet.Pattern-b402a2a4-bf38-4266-83b3-a21a10f3c259",
+																"Type":	"BlockSet",
+																"Skip":	false,
+																"BlockSet":	{
+																	"$NodeId":	"BlockSet.BlockMask-2c813d6a-1295-4be9-9f50-c833f2014e82",
+																	"Inclusive":	true,
+																	"Materials":	[{
+																			"$NodeId":	"Material-8e6ba72f-d847-4158-9e6b-928828afb48f",
+																			"Solid":	"Soil_Grass"
+																		}, {
+																			"$NodeId":	"Material-c89ca1d4-ab0f-436e-93e7-c7b5c789d001",
+																			"Solid":	"Soil_Grass_Sunny"
+																		}, {
+																			"$NodeId":	"Material-46ad788f-ef37-4a8e-9cb4-67807c46fb39",
+																			"Solid":	"Soil_Grass_Full"
+																		}, {
+																			"$NodeId":	"Material-2a3add56-05e3-4228-be44-b74ed7cd2ad2",
+																			"Solid":	"Soil_Pathway"
+																		}, {
+																			"$NodeId":	"Material-5f3197fa-c678-45c4-9eff-10e8612e1322",
+																			"Solid":	"Soil_Leaves"
+																		}]
+																}
+															}
+														}
+													},
+													"Scanner":	{
+														"$NodeId":	"ColumnLinear.Scanner-7dcc113e-8509-409a-91a2-2e3d8641f25f",
+														"Type":	"ColumnLinear",
+														"Skip":	false,
+														"MaxY":	60,
+														"MinY":	0,
+														"RelativeToPosition":	false,
+														"BaseHeightName":	"Base",
+														"TopDownOrder":	true,
+														"ResultCap":	1
+													},
+													"MoldingDirection":	"None",
+													"MoldingChildren":	false
+												}, {
+													"$NodeId":	"Cluster.Prop-fa766618-f7ce-4ad4-9931-b522a4898518",
+													"Type":	"Cluster",
+													"Skip":	false,
+													"Range":	10,
+													"Seed":	"A",
+													"DistanceCurve":	{
+														"$NodeId":	"ManualCurve-3b626fab-04d1-47c1-a0d0-bbc3099ccb22",
+														"Type":	"Manual",
+														"Points":	[{
+																"$NodeId":	"CurvePoint-7f18473e-8576-4871-8683-b5d9cc1af1c6",
+																"In":	7,
+																"Out":	0.001
+															}, {
+																"$NodeId":	"CurvePoint-6448a536-92a2-42dd-9ea0-72caa2097ae6",
+																"In":	10,
+																"Out":	0
+															}]
+													},
+													"WeightedProps":	[{
+															"$NodeId":	"Weighted.Cluster.Prop-c82dc7b1-d70a-4b48-99f7-f9cb883aabf5",
+															"Weight":	1,
+															"ColumnProp":	{
+																"$NodeId":	"Column.Prop-5c709c41-d49c-477e-bc31-a3ee4ed02d95",
+																"Type":	"Column",
+																"Skip":	false,
+																"ColumnBlocks":	[{
+																		"$NodeId":	"Block.Column.Prop-91750e98-f90b-43f5-a75d-b0f35797fd5f",
+																		"Y":	0,
+																		"Material":	{
+																			"$NodeId":	"Material-f68c0eaa-6d54-4e5a-80fd-762d3c2d7d65",
+																			"Solid":	"Wood_Sticks"
+																		}
+																	}],
+																"Directionality":	{
+																	"$NodeId":	"Static.Directionality-d7e5c5e0-2838-4d37-aa34-26bb03670c6f",
+																	"Type":	"Static",
+																	"Rotation":	0,
+																	"Pattern":	{
+																		"$NodeId":	"Imported.Pattern-34370b91-ce85-476e-8fcb-7404f2ded729",
+																		"Type":	"Imported",
+																		"Skip":	false,
+																		"Name":	"Plains1_OakPattern_Floor_Trees"
+																	}
+																},
+																"Scanner":	{
+																	"$NodeId":	"ColumnLinear.Scanner-96854099-7ba0-4166-9ce2-8fc9febab244",
+																	"Type":	"ColumnLinear",
+																	"Skip":	false,
+																	"MaxY":	5,
+																	"MinY":	-5,
+																	"RelativeToPosition":	true,
+																	"BaseHeightName":	"Base",
+																	"TopDownOrder":	true,
+																	"ResultCap":	1
+																}
+															}
+														}],
+													"Pattern":	{
+														"$NodeId":	"Imported.Pattern-83432531-75e8-4bfd-9a28-5b9b59d1d5c0",
+														"Type":	"Imported",
+														"Skip":	false,
+														"Name":	"Plains1_OakPattern_Floor"
+													},
+													"Scanner":	{
+														"$NodeId":	"ColumnLinear.Scanner-f6baa6a4-6a78-4b31-aa46-f9f232b5202a",
+														"Type":	"ColumnLinear",
+														"Skip":	false,
+														"MaxY":	60,
+														"MinY":	0,
+														"RelativeToPosition":	false,
+														"BaseHeightName":	"Base",
+														"TopDownOrder":	true,
+														"ResultCap":	1
+													}
+												}]
+										}
+									}
+								}, {
+									"$NodeId":	"Weight.Weighted.Assignments-bca22fc3-e8ca-4d6a-8931-cad7e0ad33e4",
+									"Weight":	30,
+									"Assignments":	{
+										"$NodeId":	"Constant.Assignments-45933cf3-7dc7-465b-a8c4-32387466b3ba",
+										"Type":	"Constant",
+										"Prop":	{
+											"$NodeId":	"Cluster.Prop-4fe94cab-9bb7-4e3f-a92e-8a38313e1919",
+											"Type":	"Cluster",
+											"Skip":	false,
+											"Range":	10,
+											"Seed":	"A",
+											"DistanceCurve":	{
+												"$NodeId":	"ManualCurve-a5bdabff-3256-42ef-a0bb-54b5d55b08d5",
+												"Type":	"Manual",
+												"Points":	[{
+														"$NodeId":	"CurvePoint-cafa8720-f2e3-47b3-9f73-b096b6523c5b",
+														"In":	0,
+														"Out":	0.6
+													}, {
+														"$NodeId":	"CurvePoint-4c39feb4-c9f6-43b3-913a-7b7d67e522da",
+														"In":	3,
+														"Out":	0.4
+													}, {
+														"$NodeId":	"CurvePoint-cb334225-68e8-4dec-ba87-48e78ba2abb0",
+														"In":	5,
+														"Out":	0
+													}]
+											},
+											"WeightedProps":	[{
+													"$NodeId":	"Weighted.Cluster.Prop-4b5d3ab1-64c4-4949-a6f0-986dd6adb22b",
+													"Weight":	1,
+													"ColumnProp":	{
+														"$NodeId":	"Column.Prop-df045fe6-4700-46a9-899c-a042500b3a22",
+														"Type":	"Column",
+														"Skip":	false,
+														"ColumnBlocks":	[{
+																"$NodeId":	"Block.Column.Prop-0e241022-c851-4384-a0b1-9b5835de1d74",
+																"Y":	0,
+																"Material":	{
+																	"$NodeId":	"Material-d5dd3f7e-fbc7-4c84-b619-f458afc3f1b6",
+																	"Solid":	"Plant_Bush_Green"
+																}
+															}],
+														"Directionality":	{
+															"$NodeId":	"Static.Directionality-8b6b6ed9-bf58-4742-8583-d3fc74cb8bf4",
+															"Type":	"Static",
+															"Rotation":	0,
+															"Pattern":	{
+																"$NodeId":	"Imported.Pattern-02a89a51-00f8-4ca7-8dca-d26889fe8344",
+																"Type":	"Imported",
+																"Skip":	false,
+																"Name":	"Plains1_OakPattern_Floor_Trees"
+															}
+														},
+														"Scanner":	{
+															"$NodeId":	"ColumnLinear.Scanner-c0e2cb39-fe39-4844-9af4-b093fbf2fc00",
+															"Type":	"ColumnLinear",
+															"Skip":	false,
+															"MaxY":	5,
+															"MinY":	-5,
+															"RelativeToPosition":	true,
+															"BaseHeightName":	"Base",
+															"TopDownOrder":	true,
+															"ResultCap":	1
+														}
+													}
+												}],
+											"Pattern":	{
+												"$NodeId":	"Imported.Pattern-e672ae45-ffa5-43ec-9c91-5af79e667958",
+												"Type":	"Imported",
+												"Skip":	false,
+												"Name":	"Plains1_OakPattern_Floor"
+											},
+											"Scanner":	{
+												"$NodeId":	"ColumnLinear.Scanner-6d1dd527-6abd-4b09-bec7-85fab5715b5e",
+												"Type":	"ColumnLinear",
+												"Skip":	false,
+												"MaxY":	30,
+												"MinY":	0,
+												"RelativeToPosition":	false,
+												"BaseHeightName":	"Base",
+												"TopDownOrder":	true,
+												"ResultCap":	1
+											}
+										}
+									}
+								}]
+						}
+					}, {
+						"$NodeId":	"Delimiter.FieldFunction.Assignments-39c9eb23-14a5-4fb3-a86b-bffc44758639",
+						"Max":	2,
+						"Min":	0.85,
+						"Assignments":	{
+							"$NodeId":	"Constant.Assignments-609cd2af-2f22-4025-85e9-6ca37cd2e4d1",
+							"Type":	"Constant",
+							"ExportAs":	"Forest_Trees_Large_Tree",
+							"Prop":	{
+								"$NodeId":	"Union.Prop-3c899840-8743-4801-8d12-1f0df6802239",
+								"Type":	"Union",
+								"Skip":	false,
+								"Props":	[{
+										"$NodeId":	"Prefab.Prop-ab679447-923a-4bc2-be82-4b5489de72a6",
+										"Type":	"Prefab",
+										"Skip":	false,
+										"WeightedPrefabPaths":	[{
+												"$NodeId":	"WeightedPath.Prefab.Prop-fe34d420-5572-4790-b2a0-070aad8a73ec",
+												"Path":	"Trees/Beech/Stage_4",
+												"Weight":	15
+											}, {
+												"$NodeId":	"WeightedPath.Prefab.Prop-b2c417a3-8e6d-4087-bf72-74a8c28fd1da",
+												"Path":	"Trees/Beech/Stage_3",
+												"Weight":	35
+											}, {
+												"$NodeId":	"WeightedPath.Prefab.Prop-ec133bc3-ac01-4cde-95eb-347444986721",
+												"Path":	"Trees/Oak/Stage_5",
+												"Weight":	30
+											}, {
+												"$NodeId":	"WeightedPath.Prefab.Prop-ec623d79-c9ff-4774-92c7-5799f1a12760",
+												"Path":	"Trees/Oak/Stage_4",
+												"Weight":	70
+											}],
+										"LegacyPath":	false,
+										"LoadEntities":	true,
+										"Directionality":	{
+											"$NodeId":	"Random.Directionality-9e39decf-8495-408e-8c53-444573b2cd6e",
+											"Type":	"Random",
+											"Seed":	"A",
+											"Pattern":	{
+												"$NodeId":	"Imported.Pattern-331cf56a-3a88-4487-ad6b-35948d39c07a",
+												"Type":	"Imported",
+												"Skip":	false,
+												"Name":	"Plains1_OakPattern_Floor_Trees"
+											}
+										},
+										"Scanner":	{
+											"$NodeId":	"ColumnLinear.Scanner-a3fcf2f5-94c3-4f68-83a5-8e888d53589e",
+											"Type":	"ColumnLinear",
+											"Skip":	false,
+											"MaxY":	60,
+											"MinY":	0,
+											"RelativeToPosition":	false,
+											"BaseHeightName":	"Base",
+											"TopDownOrder":	true,
+											"ResultCap":	1
+										},
+										"MoldingDirection":	"None",
+										"MoldingChildren":	false
+									}, {
+										"$NodeId":	"Cluster.Prop-5d8cbdd9-4333-4915-8015-89dcb9d50ea6",
+										"Type":	"Cluster",
+										"Skip":	false,
+										"Range":	10,
+										"Seed":	"A",
+										"DistanceCurve":	{
+											"$NodeId":	"ManualCurve-e2cf5175-3e24-4169-ab95-21d53da869c5",
+											"Type":	"Manual",
+											"Points":	[{
+													"$NodeId":	"CurvePoint-e73c4a1c-f7c2-480c-9c8b-0e60ee150f08",
+													"In":	7,
+													"Out":	0.001
+												}, {
+													"$NodeId":	"CurvePoint-073eaed3-bf7b-4dad-ba14-1432f2bfca9f",
+													"In":	10,
+													"Out":	0
+												}]
+										},
+										"WeightedProps":	[{
+												"$NodeId":	"Weighted.Cluster.Prop-f7261ff9-d72c-46a8-accf-c05eb4aeea9f",
+												"Weight":	1,
+												"ColumnProp":	{
+													"$NodeId":	"Column.Prop-9cc11e30-d502-4117-b9fd-b67d5b490a80",
+													"Type":	"Column",
+													"Skip":	false,
+													"ColumnBlocks":	[{
+															"$NodeId":	"Block.Column.Prop-66d618bd-878d-48ac-a865-45242c7735f0",
+															"Y":	0,
+															"Material":	{
+																"$NodeId":	"Material-269af57c-b33e-4b10-8e86-c0296248ba8f",
+																"Solid":	"Wood_Sticks"
+															}
+														}],
+													"Directionality":	{
+														"$NodeId":	"Static.Directionality-0f8ea999-5821-4c74-8f01-41fa7d463686",
+														"Type":	"Static",
+														"Rotation":	0,
+														"Pattern":	{
+															"$NodeId":	"Imported.Pattern-7b390c7e-d2ff-4949-99dd-f673f757c629",
+															"Type":	"Imported",
+															"Skip":	false,
+															"Name":	"Plains1_OakPattern_Floor_Trees"
+														}
+													},
+													"Scanner":	{
+														"$NodeId":	"ColumnLinear.Scanner-1603efc6-3ae2-4434-9ef8-5f7bc498deaf",
+														"Type":	"ColumnLinear",
+														"Skip":	false,
+														"MaxY":	5,
+														"MinY":	-5,
+														"RelativeToPosition":	true,
+														"BaseHeightName":	"Base",
+														"TopDownOrder":	true,
+														"ResultCap":	1
+													}
+												}
+											}],
+										"Pattern":	{
+											"$NodeId":	"Imported.Pattern-908056db-d6b1-43e7-855e-d9d810dda883",
+											"Type":	"Imported",
+											"Skip":	false,
+											"Name":	"Plains1_OakPattern_Floor"
+										},
+										"Scanner":	{
+											"$NodeId":	"ColumnLinear.Scanner-744e31af-5480-4bea-be3b-bd9963fd618f",
+											"Type":	"ColumnLinear",
+											"Skip":	false,
+											"MaxY":	60,
+											"MinY":	0,
+											"RelativeToPosition":	false,
+											"BaseHeightName":	"Base",
+											"TopDownOrder":	true,
+											"ResultCap":	1
+										}
+									}, {
+										"$NodeId":	"Cluster.Prop-da51fe27-b3f1-4836-860e-afb1460f275a",
+										"Type":	"Cluster",
+										"Skip":	false,
+										"Range":	10,
+										"Seed":	"B",
+										"DistanceCurve":	{
+											"$NodeId":	"ManualCurve-a3c0820b-f1cb-4dc5-bbc7-5556a0eb967c",
+											"Type":	"Manual",
+											"Points":	[{
+													"$NodeId":	"CurvePoint-8b022b53-bd4d-4d7e-835c-bdec5de876b4",
+													"In":	9,
+													"Out":	0.005
+												}, {
+													"$NodeId":	"CurvePoint-4d781d2f-e6f9-43cc-b34e-fb648b844939",
+													"In":	10,
+													"Out":	0
+												}]
+										},
+										"WeightedProps":	[{
+												"$NodeId":	"Weighted.Cluster.Prop-e490d619-00f9-4e6b-917c-8ccea6ba4175",
+												"Weight":	1,
+												"ColumnProp":	{
+													"$NodeId":	"Column.Prop-dda571b5-2460-425b-a9a0-ce51c541329e",
+													"Type":	"Column",
+													"Skip":	false,
+													"ColumnBlocks":	[{
+															"$NodeId":	"Block.Column.Prop-da920fc5-f296-4acd-a00e-57333538358d",
+															"Y":	0,
+															"Material":	{
+																"$NodeId":	"Material-a385c0fc-4c46-41aa-81b4-6607cb4063b4",
+																"Solid":	"Plant_Crop_Mushroom_Cap_Red"
+															}
+														}],
+													"Directionality":	{
+														"$NodeId":	"Static.Directionality-cddac7bf-a412-408a-af33-0483bdef0411",
+														"Type":	"Static",
+														"Rotation":	0,
+														"Pattern":	{
+															"$NodeId":	"Floor.Pattern-31301ed5-090b-4aa8-85e6-82cb37947015",
+															"Type":	"Floor",
+															"Skip":	false,
+															"Origin":	{
+																"$NodeId":	"BlockType.Pattern-68949e4a-52f1-4222-9f5d-2e15c911bc2d",
+																"Type":	"BlockType",
+																"Skip":	false,
+																"Material":	{
+																	"$NodeId":	"Material-e8f4b0f2-6e80-47c7-9abc-e4eb2c87e2d5",
+																	"Solid":	"Empty"
+																}
+															},
+															"Floor":	{
+																"$NodeId":	"BlockSet.Pattern-f2030c9e-4bf9-4da2-baf8-9f5b3961ca21",
+																"Type":	"BlockSet",
+																"Skip":	false,
+																"BlockSet":	{
+																	"$NodeId":	"BlockSet.BlockMask-062548e4-6bfa-4709-b612-f9c0eb504006",
+																	"Inclusive":	true,
+																	"Materials":	[{
+																			"$NodeId":	"Material-89dd5621-d8e2-497a-9d33-a7faa43284f2",
+																			"Solid":	"Soil_Pathway"
+																		}, {
+																			"$NodeId":	"Material-330de50c-61b3-4d0c-882c-7ba8b71f2831",
+																			"Solid":	"Soil_Leaves"
+																		}]
+																}
+															}
+														}
+													},
+													"Scanner":	{
+														"$NodeId":	"ColumnLinear.Scanner-5a6bd30c-dfea-40e4-bbcb-6d2af9bc6eab",
+														"Type":	"ColumnLinear",
+														"Skip":	false,
+														"MaxY":	5,
+														"MinY":	-5,
+														"RelativeToPosition":	true,
+														"BaseHeightName":	"Base",
+														"TopDownOrder":	true,
+														"ResultCap":	1
+													}
+												}
+											}],
+										"Pattern":	{
+											"$NodeId":	"Imported.Pattern-5b52c2c3-bc19-4e58-a153-19f2eeb246d4",
+											"Type":	"Imported",
+											"Skip":	false,
+											"Name":	"Plains1_OakPattern_Floor"
+										},
+										"Scanner":	{
+											"$NodeId":	"ColumnLinear.Scanner-b87b312f-bf4a-4151-9a5c-61695a8d83c8",
+											"Type":	"ColumnLinear",
+											"Skip":	false,
+											"MaxY":	60,
+											"MinY":	0,
+											"RelativeToPosition":	false,
+											"BaseHeightName":	"Base",
+											"TopDownOrder":	true,
+											"ResultCap":	1
+										}
+									}]
+							}
+						}
+					}]
+			}
+		}, {
+			"$NodeId":	"Weight.Weighted.Assignments-1f74f7fa-079c-4f01-90ac-cf792dd20c34",
+			"Weight":	1,
+			"Assignments":	{
+				"$NodeId":	"Imported.Assignments-928c59a9-f15a-4750-91d2-543e6ca6931b",
+				"Type":	"Imported",
+				"Name":	"Forest_Trees_Large_Tree"
+			}
+		}],
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Weighted.Assignments-7ebc191a-56e9-4df1-81a1-485ef733165e":	{
+				"$Position":	{
+					"$x":	-3410,
+					"$y":	4537
+				},
+				"$Title":	"[ROOT] Weighted Assignments"
+			},
+			"Weight.Weighted.Assignments-da1cf80f-8e69-49d9-a7cc-bcb448734bf8":	{
+				"$Position":	{
+					"$x":	-2608,
+					"$y":	4558
+				}
+			},
+			"FieldFunction.Assignments-c6e810ae-0dd8-46a4-92d2-d1152eb938c2":	{
+				"$Position":	{
+					"$x":	-2019,
+					"$y":	4569
+				}
+			},
+			"SumDensityNode-7e54e848-d0a4-4b0e-978f-cbce3c99b63e":	{
+				"$Position":	{
+					"$x":	-1163,
+					"$y":	4110
+				}
+			},
+			"CurveMapper.Density-5f6c9237-7528-4bfc-b78e-55747758ae04":	{
+				"$Position":	{
+					"$x":	-512,
+					"$y":	4018
+				}
+			},
+			"ManualCurve-7359329f-4650-495d-9c13-99102c91fe22":	{
+				"$Position":	{
+					"$x":	179,
+					"$y":	4030
+				}
+			},
+			"CurvePoint-8d6c9a10-8fb8-4271-9cde-0a3b54ef1092":	{
+				"$Position":	{
+					"$x":	837,
+					"$y":	3897
+				}
+			},
+			"CurvePoint-7dfac78b-df88-4f44-b829-93614187aab8":	{
+				"$Position":	{
+					"$x":	847,
+					"$y":	4072
+				}
+			},
+			"CurvePoint-0555ba55-2ed7-4d40-bc5b-11ea117211d3":	{
+				"$Position":	{
+					"$x":	856,
+					"$y":	4240
+				}
+			},
+			"ImportedDensityNode-dfd5e103-06ed-4723-865d-72ab12885283":	{
+				"$Position":	{
+					"$x":	187,
+					"$y":	3777
+				}
+			},
+			"MultiplierDensityNode-90e0fc0c-ebeb-4ceb-abe1-5dc8591a5e50":	{
+				"$Position":	{
+					"$x":	-503,
+					"$y":	4602
+				}
+			},
+			"SimplexNoise2DDensityNode-768f1bee-0fb8-4191-9a3f-83dbd3be721b":	{
+				"$Position":	{
+					"$x":	130,
+					"$y":	4558
+				}
+			},
+			"ConstantDensityNode-ea00baf5-86e7-4959-b064-70a6b62dba29":	{
+				"$Position":	{
+					"$x":	131,
+					"$y":	4897
+				}
+			},
+			"Delimiter.FieldFunction.Assignments-3b83edf3-3a0d-416d-a49b-120ba6e7a8f0":	{
+				"$Position":	{
+					"$x":	-623,
+					"$y":	5113
+				}
+			},
+			"Weighted.Assignments-eb835899-bf0a-4583-9321-a647ea8b4432":	{
+				"$Position":	{
+					"$x":	-144,
+					"$y":	5109
+				}
+			},
+			"Weight.Weighted.Assignments-a4936edc-f746-4e47-8d2e-e3196d3a9235":	{
+				"$Position":	{
+					"$x":	892,
+					"$y":	5019
+				}
+			},
+			"Constant.Assignments-af3f9d68-4a95-457a-b3b6-21ff6fc142b9":	{
+				"$Position":	{
+					"$x":	1384,
+					"$y":	5004
+				}
+			},
+			"Union.Prop-ed8e23b1-213b-4b28-aee2-7d17135672d4":	{
+				"$Position":	{
+					"$x":	2029,
+					"$y":	5051
+				}
+			},
+			"Prefab.Prop-2486f8c6-b0d6-47b9-b66f-de6fe3437257":	{
+				"$Position":	{
+					"$x":	2630,
+					"$y":	4941
+				}
+			},
+			"WeightedPath.Prefab.Prop-a6b42cb8-b33e-4766-bf6d-0a58095cc028":	{
+				"$Position":	{
+					"$x":	3403,
+					"$y":	4721
+				}
+			},
+			"WeightedPath.Prefab.Prop-142e07a1-9c4b-4795-9371-d5432f6ff49a":	{
+				"$Position":	{
+					"$x":	3401,
+					"$y":	4903
+				}
+			},
+			"Random.Directionality-f560d6ca-4786-47c3-8db4-a3be9f614f28":	{
+				"$Position":	{
+					"$x":	3390,
+					"$y":	5111
+				}
+			},
+			"Floor.Pattern-60788416-e4a9-404d-8c13-b38c6642ba09":	{
+				"$Position":	{
+					"$x":	4036,
+					"$y":	5100
+				}
+			},
+			"BlockSet.Pattern-505bba54-f161-4c23-8d7f-c64d74709a34":	{
+				"$Position":	{
+					"$x":	4684,
+					"$y":	4932
+				}
+			},
+			"BlockSet.BlockMask-c7dcb1a0-0c6c-4c4f-b813-3c9bc6b6dea0":	{
+				"$Position":	{
+					"$x":	5316,
+					"$y":	4937
+				}
+			},
+			"Material-43c2c412-b356-4371-9a6f-640c667669d3":	{
+				"$Position":	{
+					"$x":	5818,
+					"$y":	4901
+				}
+			},
+			"BlockSet.Pattern-b402a2a4-bf38-4266-83b3-a21a10f3c259":	{
+				"$Position":	{
+					"$x":	4629,
+					"$y":	5285
+				}
+			},
+			"BlockSet.BlockMask-2c813d6a-1295-4be9-9f50-c833f2014e82":	{
+				"$Position":	{
+					"$x":	5288,
+					"$y":	5295
+				}
+			},
+			"Material-8e6ba72f-d847-4158-9e6b-928828afb48f":	{
+				"$Position":	{
+					"$x":	6005,
+					"$y":	5239
+				}
+			},
+			"Material-c89ca1d4-ab0f-436e-93e7-c7b5c789d001":	{
+				"$Position":	{
+					"$x":	6028,
+					"$y":	5439
+				}
+			},
+			"Material-46ad788f-ef37-4a8e-9cb4-67807c46fb39":	{
+				"$Position":	{
+					"$x":	6009,
+					"$y":	5650
+				}
+			},
+			"Material-2a3add56-05e3-4228-be44-b74ed7cd2ad2":	{
+				"$Position":	{
+					"$x":	6030,
+					"$y":	5870
+				}
+			},
+			"Material-5f3197fa-c678-45c4-9eff-10e8612e1322":	{
+				"$Position":	{
+					"$x":	6015,
+					"$y":	6049
+				}
+			},
+			"ColumnLinear.Scanner-7dcc113e-8509-409a-91a2-2e3d8641f25f":	{
+				"$Position":	{
+					"$x":	3386,
+					"$y":	5280
+				}
+			},
+			"Cluster.Prop-fa766618-f7ce-4ad4-9931-b522a4898518":	{
+				"$Position":	{
+					"$x":	2639,
+					"$y":	5859
+				}
+			},
+			"ManualCurve-3b626fab-04d1-47c1-a0d0-bbc3099ccb22":	{
+				"$Position":	{
+					"$x":	3336,
+					"$y":	5833
+				}
+			},
+			"CurvePoint-7f18473e-8576-4871-8683-b5d9cc1af1c6":	{
+				"$Position":	{
+					"$x":	3981,
+					"$y":	5692
+				}
+			},
+			"CurvePoint-6448a536-92a2-42dd-9ea0-72caa2097ae6":	{
+				"$Position":	{
+					"$x":	3964,
+					"$y":	5842
+				}
+			},
+			"Weighted.Cluster.Prop-c82dc7b1-d70a-4b48-99f7-f9cb883aabf5":	{
+				"$Position":	{
+					"$x":	3382,
+					"$y":	6036
+				}
+			},
+			"Column.Prop-5c709c41-d49c-477e-bc31-a3ee4ed02d95":	{
+				"$Position":	{
+					"$x":	3952,
+					"$y":	6003
+				}
+			},
+			"Block.Column.Prop-91750e98-f90b-43f5-a75d-b0f35797fd5f":	{
+				"$Position":	{
+					"$x":	4667,
+					"$y":	6015
+				}
+			},
+			"Material-f68c0eaa-6d54-4e5a-80fd-762d3c2d7d65":	{
+				"$Position":	{
+					"$x":	5106,
+					"$y":	5992
+				}
+			},
+			"Static.Directionality-d7e5c5e0-2838-4d37-aa34-26bb03670c6f":	{
+				"$Position":	{
+					"$x":	4666,
+					"$y":	6163
+				}
+			},
+			"Imported.Pattern-34370b91-ce85-476e-8fcb-7404f2ded729":	{
+				"$Position":	{
+					"$x":	5274,
+					"$y":	6172
+				}
+			},
+			"ColumnLinear.Scanner-96854099-7ba0-4166-9ce2-8fc9febab244":	{
+				"$Position":	{
+					"$x":	4670,
+					"$y":	6305
+				}
+			},
+			"Imported.Pattern-83432531-75e8-4bfd-9a28-5b9b59d1d5c0":	{
+				"$Position":	{
+					"$x":	3384,
+					"$y":	6218
+				}
+			},
+			"ColumnLinear.Scanner-f6baa6a4-6a78-4b31-aa46-f9f232b5202a":	{
+				"$Position":	{
+					"$x":	3361,
+					"$y":	6476
+				}
+			},
+			"Weight.Weighted.Assignments-bca22fc3-e8ca-4d6a-8931-cad7e0ad33e4":	{
+				"$Position":	{
+					"$x":	779,
+					"$y":	7296
+				}
+			},
+			"Constant.Assignments-45933cf3-7dc7-465b-a8c4-32387466b3ba":	{
+				"$Position":	{
+					"$x":	1255,
+					"$y":	7302
+				}
+			},
+			"Cluster.Prop-4fe94cab-9bb7-4e3f-a92e-8a38313e1919":	{
+				"$Position":	{
+					"$x":	1847,
+					"$y":	7310
+				}
+			},
+			"ManualCurve-a5bdabff-3256-42ef-a0bb-54b5d55b08d5":	{
+				"$Position":	{
+					"$x":	2544,
+					"$y":	7232
+				}
+			},
+			"CurvePoint-cafa8720-f2e3-47b3-9f73-b096b6523c5b":	{
+				"$Position":	{
+					"$x":	3187,
+					"$y":	7238
+				}
+			},
+			"CurvePoint-4c39feb4-c9f6-43b3-913a-7b7d67e522da":	{
+				"$Position":	{
+					"$x":	3192,
+					"$y":	7394
+				}
+			},
+			"CurvePoint-cb334225-68e8-4dec-ba87-48e78ba2abb0":	{
+				"$Position":	{
+					"$x":	3206,
+					"$y":	7538
+				}
+			},
+			"Weighted.Cluster.Prop-4b5d3ab1-64c4-4949-a6f0-986dd6adb22b":	{
+				"$Position":	{
+					"$x":	2535,
+					"$y":	7428
+				}
+			},
+			"Column.Prop-df045fe6-4700-46a9-899c-a042500b3a22":	{
+				"$Position":	{
+					"$x":	3043,
+					"$y":	7752
+				}
+			},
+			"Block.Column.Prop-0e241022-c851-4384-a0b1-9b5835de1d74":	{
+				"$Position":	{
+					"$x":	3753,
+					"$y":	7747
+				}
+			},
+			"Material-d5dd3f7e-fbc7-4c84-b619-f458afc3f1b6":	{
+				"$Position":	{
+					"$x":	4179,
+					"$y":	7728
+				}
+			},
+			"Static.Directionality-8b6b6ed9-bf58-4742-8583-d3fc74cb8bf4":	{
+				"$Position":	{
+					"$x":	3731,
+					"$y":	7905
+				}
+			},
+			"Imported.Pattern-02a89a51-00f8-4ca7-8dca-d26889fe8344":	{
+				"$Position":	{
+					"$x":	4346,
+					"$y":	7904
+				}
+			},
+			"ColumnLinear.Scanner-c0e2cb39-fe39-4844-9af4-b093fbf2fc00":	{
+				"$Position":	{
+					"$x":	3749,
+					"$y":	8097
+				}
+			},
+			"Imported.Pattern-e672ae45-ffa5-43ec-9c91-5af79e667958":	{
+				"$Position":	{
+					"$x":	2604,
+					"$y":	8061
+				}
+			},
+			"ColumnLinear.Scanner-6d1dd527-6abd-4b09-bec7-85fab5715b5e":	{
+				"$Position":	{
+					"$x":	2560,
+					"$y":	8493
+				}
+			},
+			"Delimiter.FieldFunction.Assignments-39c9eb23-14a5-4fb3-a86b-bffc44758639":	{
+				"$Position":	{
+					"$x":	-538,
+					"$y":	10126
+				}
+			},
+			"Constant.Assignments-609cd2af-2f22-4025-85e9-6ca37cd2e4d1":	{
+				"$Position":	{
+					"$x":	-54,
+					"$y":	10102
+				}
+			},
+			"Union.Prop-3c899840-8743-4801-8d12-1f0df6802239":	{
+				"$Position":	{
+					"$x":	567,
+					"$y":	10097
+				}
+			},
+			"Prefab.Prop-ab679447-923a-4bc2-be82-4b5489de72a6":	{
+				"$Position":	{
+					"$x":	1243,
+					"$y":	10048
+				}
+			},
+			"WeightedPath.Prefab.Prop-fe34d420-5572-4790-b2a0-070aad8a73ec":	{
+				"$Position":	{
+					"$x":	2026,
+					"$y":	9521
+				}
+			},
+			"WeightedPath.Prefab.Prop-b2c417a3-8e6d-4087-bf72-74a8c28fd1da":	{
+				"$Position":	{
+					"$x":	2026,
+					"$y":	9696
+				}
+			},
+			"WeightedPath.Prefab.Prop-ec133bc3-ac01-4cde-95eb-347444986721":	{
+				"$Position":	{
+					"$x":	2014,
+					"$y":	9878
+				}
+			},
+			"WeightedPath.Prefab.Prop-ec623d79-c9ff-4774-92c7-5799f1a12760":	{
+				"$Position":	{
+					"$x":	2007,
+					"$y":	10058
+				}
+			},
+			"Random.Directionality-9e39decf-8495-408e-8c53-444573b2cd6e":	{
+				"$Position":	{
+					"$x":	2003,
+					"$y":	10218
+				}
+			},
+			"Imported.Pattern-331cf56a-3a88-4487-ad6b-35948d39c07a":	{
+				"$Position":	{
+					"$x":	2605,
+					"$y":	10228
+				}
+			},
+			"ColumnLinear.Scanner-a3fcf2f5-94c3-4f68-83a5-8e888d53589e":	{
+				"$Position":	{
+					"$x":	1999,
+					"$y":	10390
+				}
+			},
+			"Cluster.Prop-5d8cbdd9-4333-4915-8015-89dcb9d50ea6":	{
+				"$Position":	{
+					"$x":	1265,
+					"$y":	11012
+				}
+			},
+			"ManualCurve-e2cf5175-3e24-4169-ab95-21d53da869c5":	{
+				"$Position":	{
+					"$x":	1962,
+					"$y":	10986
+				}
+			},
+			"CurvePoint-e73c4a1c-f7c2-480c-9c8b-0e60ee150f08":	{
+				"$Position":	{
+					"$x":	2607,
+					"$y":	10845
+				}
+			},
+			"CurvePoint-073eaed3-bf7b-4dad-ba14-1432f2bfca9f":	{
+				"$Position":	{
+					"$x":	2590,
+					"$y":	10995
+				}
+			},
+			"Weighted.Cluster.Prop-f7261ff9-d72c-46a8-accf-c05eb4aeea9f":	{
+				"$Position":	{
+					"$x":	2008,
+					"$y":	11189
+				}
+			},
+			"Column.Prop-9cc11e30-d502-4117-b9fd-b67d5b490a80":	{
+				"$Position":	{
+					"$x":	2578,
+					"$y":	11156
+				}
+			},
+			"Block.Column.Prop-66d618bd-878d-48ac-a865-45242c7735f0":	{
+				"$Position":	{
+					"$x":	3293,
+					"$y":	11168
+				}
+			},
+			"Material-269af57c-b33e-4b10-8e86-c0296248ba8f":	{
+				"$Position":	{
+					"$x":	3713,
+					"$y":	11139
+				}
+			},
+			"Static.Directionality-0f8ea999-5821-4c74-8f01-41fa7d463686":	{
+				"$Position":	{
+					"$x":	3292,
+					"$y":	11316
+				}
+			},
+			"Imported.Pattern-7b390c7e-d2ff-4949-99dd-f673f757c629":	{
+				"$Position":	{
+					"$x":	3900,
+					"$y":	11317
+				}
+			},
+			"ColumnLinear.Scanner-1603efc6-3ae2-4434-9ef8-5f7bc498deaf":	{
+				"$Position":	{
+					"$x":	3296,
+					"$y":	11458
+				}
+			},
+			"Imported.Pattern-908056db-d6b1-43e7-855e-d9d810dda883":	{
+				"$Position":	{
+					"$x":	1982,
+					"$y":	11429
+				}
+			},
+			"ColumnLinear.Scanner-744e31af-5480-4bea-be3b-bd9963fd618f":	{
+				"$Position":	{
+					"$x":	1987,
+					"$y":	11629
+				}
+			},
+			"Cluster.Prop-da51fe27-b3f1-4836-860e-afb1460f275a":	{
+				"$Position":	{
+					"$x":	1269,
+					"$y":	12370
+				}
+			},
+			"ManualCurve-a3c0820b-f1cb-4dc5-bbc7-5556a0eb967c":	{
+				"$Position":	{
+					"$x":	1966,
+					"$y":	12344
+				}
+			},
+			"CurvePoint-8b022b53-bd4d-4d7e-835c-bdec5de876b4":	{
+				"$Position":	{
+					"$x":	2611,
+					"$y":	12203
+				}
+			},
+			"CurvePoint-4d781d2f-e6f9-43cc-b34e-fb648b844939":	{
+				"$Position":	{
+					"$x":	2594,
+					"$y":	12353
+				}
+			},
+			"Weighted.Cluster.Prop-e490d619-00f9-4e6b-917c-8ccea6ba4175":	{
+				"$Position":	{
+					"$x":	2012,
+					"$y":	12547
+				}
+			},
+			"Column.Prop-dda571b5-2460-425b-a9a0-ce51c541329e":	{
+				"$Position":	{
+					"$x":	2582,
+					"$y":	12514
+				}
+			},
+			"Block.Column.Prop-da920fc5-f296-4acd-a00e-57333538358d":	{
+				"$Position":	{
+					"$x":	3297,
+					"$y":	12526
+				}
+			},
+			"Material-a385c0fc-4c46-41aa-81b4-6607cb4063b4":	{
+				"$Position":	{
+					"$x":	3717,
+					"$y":	12498
+				}
+			},
+			"Static.Directionality-cddac7bf-a412-408a-af33-0483bdef0411":	{
+				"$Position":	{
+					"$x":	3296,
+					"$y":	12674
+				}
+			},
+			"Floor.Pattern-31301ed5-090b-4aa8-85e6-82cb37947015":	{
+				"$Position":	{
+					"$x":	3907,
+					"$y":	12692
+				}
+			},
+			"BlockType.Pattern-68949e4a-52f1-4222-9f5d-2e15c911bc2d":	{
+				"$Position":	{
+					"$x":	4516,
+					"$y":	12594
+				}
+			},
+			"Material-e8f4b0f2-6e80-47c7-9abc-e4eb2c87e2d5":	{
+				"$Position":	{
+					"$x":	5158,
+					"$y":	12617
+				}
+			},
+			"BlockSet.Pattern-f2030c9e-4bf9-4da2-baf8-9f5b3961ca21":	{
+				"$Position":	{
+					"$x":	4513,
+					"$y":	12804
+				}
+			},
+			"BlockSet.BlockMask-062548e4-6bfa-4709-b612-f9c0eb504006":	{
+				"$Position":	{
+					"$x":	5126,
+					"$y":	12804
+				}
+			},
+			"Material-89dd5621-d8e2-497a-9d33-a7faa43284f2":	{
+				"$Position":	{
+					"$x":	5724,
+					"$y":	12778
+				}
+			},
+			"Material-330de50c-61b3-4d0c-882c-7ba8b71f2831":	{
+				"$Position":	{
+					"$x":	5712,
+					"$y":	12944
+				}
+			},
+			"ColumnLinear.Scanner-5a6bd30c-dfea-40e4-bbcb-6d2af9bc6eab":	{
+				"$Position":	{
+					"$x":	3300,
+					"$y":	12816
+				}
+			},
+			"Imported.Pattern-5b52c2c3-bc19-4e58-a153-19f2eeb246d4":	{
+				"$Position":	{
+					"$x":	1986,
+					"$y":	12787
+				}
+			},
+			"ColumnLinear.Scanner-b87b312f-bf4a-4151-9a5c-61695a8d83c8":	{
+				"$Position":	{
+					"$x":	1991,
+					"$y":	12987
+				}
+			},
+			"Weight.Weighted.Assignments-1f74f7fa-079c-4f01-90ac-cf792dd20c34":	{
+				"$Position":	{
+					"$x":	-2563,
+					"$y":	5241
+				}
+			},
+			"Imported.Assignments-928c59a9-f15a-4750-91d2-543e6ca6931b":	{
+				"$Position":	{
+					"$x":	-2049,
+					"$y":	5249
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[{
+				"$Position":	{
+					"$x":	730.875,
+					"$y":	4531.3125
+				},
+				"$width":	6011.4375,
+				"$height":	2427,
+				"$name":	"Small Trees"
+			}, {
+				"$Position":	{
+					"$x":	695.8125,
+					"$y":	7095.0625
+				},
+				"$width":	4289.1875,
+				"$height":	1929.125,
+				"$name":	"Bushes"
+			}, {
+				"$Position":	{
+					"$x":	-102.125,
+					"$y":	9368.5625
+				},
+				"$width":	6831.75,
+				"$height":	4249.5,
+				"$name":	"Large Trees"
+			}],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Assignments"
+	}
+}

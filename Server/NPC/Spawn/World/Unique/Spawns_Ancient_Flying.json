@@ -1,0 +1,23 @@
+{
+  "NPCs": [
+    {
+      "Id": "Archaeopteryx",
+      "Weight": 6,
+      "SpawnBlockSet": "Ancient_Flying"
+    },
+    {
+      "Id": "Pterodactyl",
+      "Weight": 1,
+      "SpawnBlockSet": "Ancient_Flying",
+      "Flock": "Group_Tiny"
+    },
+    {
+      "Id": "Scarak_Seeker",
+      "Weight": 4,
+      "SpawnBlockSet": "Ancient_Flying"
+    }
+  ],
+  "Environments": [
+    "Env_Wormhole_Ancient"
+  ]
+}

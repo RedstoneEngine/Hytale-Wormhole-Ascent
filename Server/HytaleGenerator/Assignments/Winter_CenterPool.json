@@ -1,0 +1,127 @@
+{
+	"$NodeId":	"Constant.Assignments-f2a4f331-cf47-49fa-ad65-d4fb6836c8a1",
+	"Type":	"Constant",
+	"ExportAs":	"Winter_CenterPool",
+	"Prop":	{
+		"$NodeId":	"PondFiller.Prop-95df4fb8-2090-49b7-9fcb-b9443045749e",
+		"Type":	"PondFiller",
+		"Skip":	false,
+		"Bounds":	{
+			"$NodeId":	"Bounds3i-0e95aec8-10a1-4c5d-bb10-fd82de87c36a",
+			"PointA":	{
+				"$NodeId":	"Vector3i-7d3f0d8b-3e21-48bf-950a-5601d7ed9092",
+				"X":	-20,
+				"Y":	3,
+				"Z":	-20
+			},
+			"PointB":	{
+				"$NodeId":	"Vector3i-4b60e507-f405-483f-ae12-c94777fb69d2",
+				"X":	20,
+				"Y":	15,
+				"Z":	20
+			}
+		},
+		"BarrierBlockSet":	{
+			"$NodeId":	"BlockSet.BlockMask-1f889017-9d27-4196-b1fb-922f0de3e9f6",
+			"Inclusive":	false,
+			"Materials":	[{
+					"$NodeId":	"Material-f4706393-28c3-4562-8813-58133807bed0",
+					"Solid":	"Empty",
+					"SolidBottomUp":	false
+				}, {
+					"$NodeId":	"Material-ae20893f-8a85-4afa-95b5-67083c30a368",
+					"Solid":	"Light_Block",
+					"SolidBottomUp":	false
+				}]
+		},
+		"FillMaterial":	{
+			"$NodeId":	"ConstantMaterialProvider-cf516d11-4ad9-48b3-8099-3734a6d6120a",
+			"Type":	"Constant",
+			"Material":	{
+				"$NodeId":	"Material-e3033181-edf4-45e6-91cf-911f6fc4e0ad",
+				"Fluid":	"Water_Source",
+				"SolidBottomUp":	false
+			}
+		}
+	},
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Constant.Assignments-f2a4f331-cf47-49fa-ad65-d4fb6836c8a1":	{
+				"$Position":	{
+					"$x":	8042,
+					"$y":	-370
+				},
+				"$Title":	"[ROOT] Constant Assignments"
+			},
+			"PondFiller.Prop-95df4fb8-2090-49b7-9fcb-b9443045749e":	{
+				"$Position":	{
+					"$x":	8672,
+					"$y":	-298
+				}
+			},
+			"Bounds3i-0e95aec8-10a1-4c5d-bb10-fd82de87c36a":	{
+				"$Position":	{
+					"$x":	9542,
+					"$y":	-724
+				}
+			},
+			"Vector3i-7d3f0d8b-3e21-48bf-950a-5601d7ed9092":	{
+				"$Position":	{
+					"$x":	9882,
+					"$y":	-803
+				}
+			},
+			"Vector3i-4b60e507-f405-483f-ae12-c94777fb69d2":	{
+				"$Position":	{
+					"$x":	9873,
+					"$y":	-601
+				}
+			},
+			"BlockSet.BlockMask-1f889017-9d27-4196-b1fb-922f0de3e9f6":	{
+				"$Position":	{
+					"$x":	9537,
+					"$y":	-255
+				}
+			},
+			"Material-f4706393-28c3-4562-8813-58133807bed0":	{
+				"$Position":	{
+					"$x":	10098,
+					"$y":	-380
+				}
+			},
+			"Material-ae20893f-8a85-4afa-95b5-67083c30a368":	{
+				"$Position":	{
+					"$x":	10126,
+					"$y":	-184
+				}
+			},
+			"ConstantMaterialProvider-cf516d11-4ad9-48b3-8099-3734a6d6120a":	{
+				"$Position":	{
+					"$x":	9525,
+					"$y":	-34
+				}
+			},
+			"Material-e3033181-edf4-45e6-91cf-911f6fc4e0ad":	{
+				"$Position":	{
+					"$x":	10167,
+					"$y":	31
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[],
+		"$Comments":	[{
+				"$Position":	{
+					"$x":	9072.75,
+					"$y":	-925
+				},
+				"$width":	250,
+				"$height":	150,
+				"$name":	"Comment",
+				"$text":	"This takes up a majority of the performance time due to horiz size"
+			}],
+		"$WorkspaceID":	"HytaleGenerator - Assignments"
+	}
+}

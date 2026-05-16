@@ -1,0 +1,46 @@
+{
+  "TranslationProperties": {
+    "Name": "AncientLog Portal",
+    "Description": ""
+  },
+  "BlockType": {
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "HubPortal",
+            "WorldName": "AncientLog_World",
+            "InstanceTemplate": "AncientLog"
+          }
+        ]
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Cloth_Green.png"
+      }
+    ],
+    "Light": {
+      "Color": "#ab5"
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "Parent": "Wormhole_Portal_Block"
+}

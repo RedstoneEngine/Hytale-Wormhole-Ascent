@@ -1,0 +1,12 @@
+{
+  "IncludeBlockTypes": [
+    "Rock_Ice",
+    "Rock_Ice_Permafrost",
+    "Soil_Snow",
+    "Soil_Grass_Cold",
+    "Soil_Needles",
+    "Rock_Aqua_Cobble",
+    "Soil_Pebbles",
+    "Rock_Shale"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "IncludeBlockTypes": [
+    "Plant_Moss_Block_Green",
+    "Plant_Moss_Block_Yellow",
+    "Plant_Moss_Rug_Green",
+    "Plant_Moss_Rug_Yellow",
+    "Rock_Stone_Cobble_Mossy",
+    "Plant_Vine_Wall"
+  ]
+}

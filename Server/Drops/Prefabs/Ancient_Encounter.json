@@ -1,0 +1,376 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Plant_Crop_Mushroom_Block_Blue",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            },
+            "Weight": 5
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "QuantityMin": 2,
+              "QuantityMax": 5,
+              "ItemId": "Plant_Crop_Mushroom_Block_Red"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "ItemId": "Plant_Crop_Mushroom_Block_White",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Plant_Crop_Mushroom_Block_Yellow",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            },
+            "Weight": 5
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Plant_Crop_Mushroom_Block_Green",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            },
+            "Weight": 5
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "QuantityMin": 2,
+              "QuantityMax": 5,
+              "ItemId": "Plant_Crop_Mushroom_Block_Purple"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Wood_Jungle_Trunk",
+              "QuantityMin": 5,
+              "QuantityMax": 10
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Wood_Banyan_Trunk",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Rock_Stone_Cobble",
+              "QuantityMin": 5,
+              "QuantityMax": 10
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Soil_Dirt_Lush",
+              "QuantityMin": 7,
+              "QuantityMax": 15
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "ItemId": "Plant_Crop_Mushroom_Common_Blue",
+              "QuantityMin": 1,
+              "QuantityMax": 3
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "QuantityMax": 3,
+              "ItemId": "Plant_Crop_Mushroom_Cap_Red"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "QuantityMax": 3,
+              "ItemId": "Plant_Crop_Mushroom_Cap_White"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "QuantityMax": 3,
+              "ItemId": "Plant_Crop_Mushroom_Boomshroom_Large"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "QuantityMax": 3,
+              "ItemId": "Plant_Crop_Mushroom_Shelve_Green"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 15,
+            "Item": {
+              "QuantityMax": 3,
+              "ItemId": "Plant_Crop_Mushroom_Glowing_Purple"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Rubble_Stone_Mossy",
+              "QuantityMin": 2,
+              "QuantityMax": 6
+            },
+            "Weight": 10
+          }
+        ],
+        "RollsMax": 4,
+        "RollsMin": 0
+      },
+      {
+        "Type": "Choice",
+        "RollsMin": 0,
+        "RollsMax": 2,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Food_Wildmeat_Raw",
+              "QuantityMin": 3,
+              "QuantityMax": 6
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "ItemId": "Food_Wildmeat_Cooked",
+              "QuantityMin": 1,
+              "QuantityMax": 2
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 10,
+            "Item": {
+              "ItemId": "Plant_Fruit_Berries_Red",
+              "QuantityMin": 3,
+              "QuantityMax": 5
+            }
+          }
+        ]
+      },
+      {
+        "Type": "Choice",
+        "RollsMax": 2,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Weight": 3,
+            "Item": {
+              "ItemId": "Plant_Crop_Berry_Block",
+              "QuantityMax": 3
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 17,
+            "Item": {
+              "QuantityMin": 2,
+              "QuantityMax": 6,
+              "ItemId": "Ingredient_Hide_Light"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "ItemId": "Ingredient_Stick",
+              "QuantityMin": 3,
+              "QuantityMax": 6
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 5,
+            "Item": {
+              "ItemId": "Ingredient_Fibre",
+              "QuantityMin": 5,
+              "QuantityMax": 10
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ingredient_Sac_Venom",
+              "QuantityMin": 1,
+              "QuantityMax": 5
+            },
+            "Weight": 10
+          },
+          {
+            "Type": "Single",
+            "Weight": 3,
+            "Item": {
+              "QuantityMin": 1,
+              "QuantityMax": 3,
+              "ItemId": "Ingredient_Hide_Medium"
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 3,
+            "Item": {
+              "ItemId": "Ingredient_Fabric_Scrap_Linen",
+              "QuantityMin": 2,
+              "QuantityMax": 3
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 3,
+            "Item": {
+              "ItemId": "Ingredient_Bone_Fragment",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          }
+        ],
+        "RollsMin": 1
+      },
+      {
+        "Type": "Multiple",
+        "Containers": [
+          {
+            "Type": "Choice",
+            "RollsMax": 1,
+            "Containers": [
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Weapon_Sword_Crude"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Weapon_Daggers_Crude"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Tool_Pickaxe_Crude"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Weapon_Sword_Copper"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Weapon_Daggers_Copper"
+                }
+              },
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Tool_Pickaxe_Copper"
+                }
+              },
+              {
+                "Type": "Single",
+                "Weight": 25,
+                "Item": {
+                  "ItemId": "Weapon_Sword_Iron"
+                }
+              },
+              {
+                "Type": "Single",
+                "Weight": 25,
+                "Item": {
+                  "ItemId": "Weapon_Daggers_Iron"
+                }
+              },
+              {
+                "Type": "Single",
+                "Weight": 25,
+                "Item": {
+                  "ItemId": "Tool_Pickaxe_Iron"
+                }
+              },
+              {
+                "Type": "Empty",
+                "Weight": 200
+              }
+            ],
+            "RollsMin": 1
+          },
+          {
+            "Type": "Choice",
+            "RollsMin": 1,
+            "Containers": [
+              {
+                "Type": "Single",
+                "Item": {
+                  "ItemId": "Ore_Copper",
+                  "QuantityMin": 1,
+                  "QuantityMax": 4
+                },
+                "Weight": 200
+              },
+              {
+                "Type": "Single",
+                "Weight": 25,
+                "Item": {
+                  "ItemId": "Ore_Iron",
+                  "QuantityMin": 1,
+                  "QuantityMax": 4
+                }
+              },
+              {
+                "Type": "Empty",
+                "Weight": 200
+              }
+            ],
+            "RollsMax": 1
+          }
+        ]
+      }
+    ]
+  }
+}

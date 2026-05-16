@@ -1,0 +1,149 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Choice",
+        "RollsMax": 3,
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ore_Copper",
+              "QuantityMin": 1,
+              "QuantityMax": 3
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ore_Iron",
+              "QuantityMin": 2,
+              "QuantityMax": 4
+            },
+            "Weight": 200
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ingredient_Charcoal",
+              "QuantityMin": 2,
+              "QuantityMax": 5
+            }
+          },
+          {
+            "Type": "Single",
+            "Weight": 50,
+            "Item": {
+              "QuantityMin": 3,
+              "QuantityMax": 6,
+              "ItemId": "Ingredient_Fabric_Scrap_Linen"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Ingredient_Hide_Light",
+              "QuantityMin": 3,
+              "QuantityMax": 6
+            }
+          }
+        ],
+        "RollsMin": 1
+      },
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Food_Wildmeat_Raw",
+              "QuantityMax": 4,
+              "QuantityMin": 2
+            }
+          },
+          {
+            "Type": "Empty",
+            "Weight": 100
+          }
+        ]
+      },
+      {
+        "Type": "Choice",
+        "Containers": [
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Axe_Iron_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Battleaxe_Steel_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Club_Iron_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Club_Steel_Flail_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Shield_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Weapon_Shortbow_Iron_Rusty"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Tool_Sickle_Steel_Rusty"
+            },
+            "Weight": 150
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Ancient_Chest"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Ancient_Hands"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Ancient_Head"
+            }
+          },
+          {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Armor_Steel_Ancient_Legs"
+            }
+          },
+          {
+            "Type": "Empty",
+            "Weight": 333
+          }
+        ]
+      }
+    ]
+  }
+}

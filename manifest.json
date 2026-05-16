@@ -1,0 +1,20 @@
+{
+  "Group": "RedEngDev",
+  "Name": "Wormhole Ascent",
+  "Version": "1.1.0",
+  "Description": "Traverse through a Wormhole of dimensions in a Race to the Top Minigame!",
+  "Authors": [
+      {
+          "Name": "RedEngDev",
+          "Url": "https://www.curseforge.com/members/redengdeveloper"
+      }
+  ],
+  "Website": "https://www.curseforge.com/hytale/mods/wormhole-ascent",
+  "ServerVersion": "2026.03.26-89796e57b",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

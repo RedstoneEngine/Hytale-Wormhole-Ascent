@@ -1,0 +1,135 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Fluid_Lava.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Fluid_Lava.png",
+  "Categories": [
+    "Blocks.Fluids"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Effect": [
+      "Lava"
+    ],
+    "Opacity": "Transparent",
+    "DamageToEntities": 13,
+    "Group": "Lava",
+    "Light": {
+      "Color": "#e90"
+    },
+    "Flags": {},
+    "BlockParticleSetId": "Lava",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "BlockTextures/Fluid_Lava.png"
+      }
+    ],
+    "ParticleColor": "#f94e11",
+    "CubeShadingMode": "Fullbright",
+    "BlockSoundSetId": "Empty",
+    "Interactions": {
+      "Collision": {
+        "Cooldown": {
+          "Id": "BurnEffect",
+          "Cooldown": 1
+        },
+        "Interactions": [
+          {
+            "Type": "Condition",
+            "RequiredGameMode": "Adventure",
+            "Next": {
+              "Type": "ApplyEffect",
+              "EffectId": {
+                "Duration": 1,
+                "OverlapBehavior": "Overwrite",
+                "ApplicationEffects": {
+                  "HorizontalSpeedMultiplier": 0.5
+                }
+              },
+              "Next": {
+                "Type": "ApplyEffect",
+                "EffectId": "Lava_Burn"
+              }
+            }
+          }
+        ]
+      },
+      "ProjectileHit": {
+        "Interactions": [
+          {
+            "Type": "DestroyBlock"
+          }
+        ]
+      },
+      "Primary": {
+        "Interactions": [
+          {
+            "Type": "DestroyBlock"
+          }
+        ]
+      }
+    },
+    "Farming": {
+      "Stages": {
+        "Default": [
+          {
+            "Type": "BlockType",
+            "Block": "Test_Lava",
+            "Duration": {
+              "Min": 1,
+              "Max": 2
+            }
+          },
+          {
+            "Type": "Spread",
+            "Executions": [
+              1,
+              1
+            ],
+            "GrowthBehaviours": [
+              {
+                "Type": "Directional",
+                "GrowthBlockTypes": [
+                  {
+                    "Weight": 1,
+                    "BlockType": "Test_Lava"
+                  }
+                ],
+                "Horizontal": [
+                  0,
+                  0
+                ],
+                "Vertical": [
+                  1,
+                  1
+                ],
+                "VerticalDirection": "Upwards"
+              }
+            ],
+            "SpreadDecayPercent": [
+              50,
+              50
+            ]
+          }
+        ]
+      },
+      "StartingStageSet": "Default"
+    },
+    "BlockEntity": {
+      "Components": {
+        "Farming": {
+          "SpreadRate": 1
+        }
+      }
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Material": [
+      "Fluid"
+    ]
+  },
+  "MaxStack": 1
+}

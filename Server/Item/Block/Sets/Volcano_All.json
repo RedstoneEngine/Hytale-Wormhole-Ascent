@@ -1,0 +1,9 @@
+{
+  "IncludeBlockTypes": [
+    "Rock_Sandstone_Red_Cobble",
+    "Soil_Gravel_Sand_Red",
+    "Rock_Aqua_Cobble",
+    "Soil_Pebbles",
+    "Rock_Shale"
+  ]
+}

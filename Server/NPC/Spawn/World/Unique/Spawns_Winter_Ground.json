@@ -1,0 +1,24 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter_Ground"
+  ],
+  "NPCs": [
+    {
+      "Id": "Ram",
+      "Weight": 5,
+      "SpawnBlockSet": "Winter_Ground",
+      "Flock": "Parent_And_Young_75_25"
+    },
+    {
+      "Id": "Bison",
+      "Flock": "Parent_And_Young_75_25",
+      "Weight": 2,
+      "SpawnBlockSet": "Winter_Ground"
+    },
+    {
+      "Id": "Bunny",
+      "Weight": 5,
+      "SpawnBlockSet": "Winter_Ground"
+    }
+  ]
+}

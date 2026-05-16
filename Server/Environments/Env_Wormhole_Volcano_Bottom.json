@@ -1,0 +1,156 @@
+{
+  "WeatherForecasts": {
+    "0": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "1": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "2": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "3": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "4": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "5": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "6": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "7": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "8": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "9": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "10": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "11": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "12": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "13": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "14": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "15": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "16": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "17": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "18": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "19": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "20": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "21": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "22": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ],
+    "23": [
+      {
+        "WeatherId": "Wormhole_Volcano_Bottom",
+        "Weight": 0
+      }
+    ]
+  },
+  "WaterTint": "#1983d9",
+  "SpawnDensity": 1,
+  "Tags": {
+    "Zone4": [
+      "Caves",
+      "Volcanic"
+    ]
+  }
+}

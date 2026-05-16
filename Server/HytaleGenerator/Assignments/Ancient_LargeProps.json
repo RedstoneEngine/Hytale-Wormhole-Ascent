@@ -1,0 +1,797 @@
+{
+	"$NodeId":	"Constant.Assignments-f2a4f331-cf47-49fa-ad65-d4fb6836c8a1",
+	"Type":	"Constant",
+	"ExportAs":	"Ancient_LargeProps",
+	"Prop":	{
+		"$NodeId":	"Locator.Prop-96ebc1fd-475c-42a6-a3f7-1c71416cd981",
+		"Type":	"Locator",
+		"Skip":	false,
+		"PlacementCap":	4,
+		"Prop":	{
+			"$NodeId":	"RandomRotator.Prop-80005f5c-4ba5-4b28-9b5d-8f83a1019ccf",
+			"Type":	"RandomRotator",
+			"Skip":	false,
+			"HorizontalRotations":	true,
+			"Prop":	{
+				"$NodeId":	"Mask.Prop-75ab9972-b379-45f6-a5ec-1a3ef9fdf584",
+				"Type":	"Mask",
+				"Skip":	false,
+				"Prop":	{
+					"$NodeId":	"Offset.Prop-dcf3f77e-87d2-4ea1-bf70-db0cb0fb444f",
+					"Type":	"Offset",
+					"Skip":	false,
+					"Offset":	{
+						"$NodeId":	"Point3D-15fa49db-c685-4eee-ab01-77a59705afcb",
+						"X":	0,
+						"Y":	-1,
+						"Z":	0
+					},
+					"Prop":	{
+						"$NodeId":	"Prefab.Prop-0d1c4f3a-82aa-4c0e-ac27-aa49f32fc6b4",
+						"Type":	"Prefab",
+						"Skip":	false,
+						"WeightedPrefabPaths":	[{
+								"$NodeId":	"WeightedPath.Prefab.Prop-8d3e6ca3-c9d4-41b1-b988-a1a3f67ff407",
+								"Path":	"Trees/Jungle_Island1/Stage_1/",
+								"Weight":	5
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-bfd93bc3-ac8d-4a7f-97cc-2073401761c8",
+								"Path":	"Trees/Jungle_Island1/Stage_0/",
+								"Weight":	2
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-e014c361-0391-40ec-89d0-893d551ead0d",
+								"Path":	"Trees/Jungle_Island1/Stage_00/",
+								"Weight":	2
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-fe2d2fda-9c0e-4400-97f0-73145552dec9",
+								"Path":	"Plants/Mushroom_Large/Green/Stage_1/",
+								"Weight":	0.2
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-02612da3-7ddd-4856-b97f-c90a171315ac",
+								"Path":	"Plants/Mushroom_Large/Purple/Stage_1/",
+								"Weight":	0.2
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-b5ab6fa1-30b8-4ace-b59f-7f63a80c5881",
+								"Path":	"Plants/Mushroom_Large/Yellow/Stage_1/",
+								"Weight":	0.2
+							}, {
+								"$NodeId":	"WeightedPath.Prefab.Prop-2a792616-75e2-4b30-b046-94c1a3ad0ddf",
+								"Path":	"Trees/Jungle_Mushroom/",
+								"Weight":	0.1
+							}],
+						"LegacyPath":	false,
+						"LoadEntities":	true,
+						"MoldingDirection":	"NONE",
+						"MoldingChildren":	false
+					}
+				},
+				"Mask":	{
+					"$NodeId":	"BlockMask-0f64b7ed-3ddf-472a-b6bc-897057ee66dc",
+					"DontReplace":	{
+						"$NodeId":	"BlockSet.BlockMask-d5720e58-9dd8-4dea-ab2e-45a3d7825414",
+						"Inclusive":	true,
+						"Materials":	[{
+								"$NodeId":	"Material-e1a91d98-fa21-4448-855b-20f586501896",
+								"Solid":	"Plant_Crop_Mushroom_Block_Blue",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-15435e64-a53e-4432-93a2-ade8fea7ed22",
+								"Solid":	"Plant_Crop_Mushroom_Block_Red",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-f30fdf18-6b22-41e3-8206-2fec50334658",
+								"Solid":	"Plant_Crop_Mushroom_Block_White",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-c1b9b5c6-58bf-4b12-85e0-c43000466bd6",
+								"Solid":	"Plant_Crop_Mushroom_Block_Yellow",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-70eb8127-8d92-4612-8d7e-44c6e48382da",
+								"Solid":	"Plant_Crop_Mushroom_Block_Green",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-8a79b92f-76e1-48d2-8119-2b4af8f0e4ef",
+								"Solid":	"Plant_Crop_Mushroom_Block_Purple",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-afa55cd0-3c06-490e-a746-342c5762e682",
+								"Solid":	"Wood_Jungle_Trunk",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-e9f498ba-116f-42a1-ac5f-904a453d5d2e",
+								"Solid":	"Wood_Jungle_Trunk_Full",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-ecbfff44-45b5-4a52-87e3-fe5b8d62a417",
+								"Solid":	"Wood_Jungle_Branch_Long",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-61e1e0c2-8f55-4896-bede-b360cf2bca14",
+								"Solid":	"Wood_Jungle_Branch_Corner",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-4042af19-ac62-44bf-baed-0aa2d4458082",
+								"Solid":	"Wood_Banyan_Trunk_Full",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-c107ea18-aef0-4dcb-b55b-ad4ddc84a3ff",
+								"Solid":	"Wood_Banyan_Branch_Long",
+								"SolidBottomUp":	false
+							}, {
+								"$NodeId":	"Material-dd1ba256-f235-4e82-b982-3c8fa350827d",
+								"Solid":	"Wood_Banyan_Branch_Corner",
+								"SolidBottomUp":	false
+							}]
+					},
+					"Advanced":	[{
+							"$NodeId":	"Rule.BlockMask-57ccd8c9-7603-4fbd-b1d9-fd8ddaa14f96",
+							"Source":	{
+								"$NodeId":	"BlockSet.BlockMask-c7d80c2b-cbd2-4ec3-b691-7aa626e86920",
+								"Inclusive":	true,
+								"Materials":	[{
+										"$NodeId":	"Material-c08ee301-8d18-4127-85db-fe10563a3813",
+										"Solid":	"Wood_Jungle_Branch_Long",
+										"SolidBottomUp":	false
+									}, {
+										"$NodeId":	"Material-850288ce-7f19-4f61-a21e-b45a3e71b7f4",
+										"Solid":	"Wood_Jungle_Branch_Corner",
+										"SolidBottomUp":	false
+									}]
+							},
+							"CanReplace":	{
+								"$NodeId":	"BlockSet.BlockMask-79832dfb-49c0-49d5-ab58-f95fc6230640",
+								"Inclusive":	true,
+								"Materials":	[{
+										"$NodeId":	"Material-e21c0c1b-42cf-4860-9741-39d8a659a524",
+										"Solid":	"Empty",
+										"SolidBottomUp":	false
+									}, {
+										"$NodeId":	"Material-879480a9-89fb-45b0-956f-16b5cc69707b",
+										"Solid":	"Light_Block",
+										"SolidBottomUp":	false
+									}]
+							}
+						}]
+				}
+			}
+		},
+		"Pattern":	{
+			"$NodeId":	"Surface.Pattern-af9188e4-c034-4d8f-b8c8-df5afdbd6b60",
+			"Type":	"Surface",
+			"Skip":	false,
+			"Surface":	{
+				"$NodeId":	"BlockSet.Pattern-86415efe-795d-4b65-99ef-15083110c5c8",
+				"Type":	"BlockSet",
+				"Skip":	false,
+				"BlockSet":	{
+					"$NodeId":	"BlockSet.BlockMask-1d6e06be-1509-4518-a23c-d17de0072b92",
+					"Inclusive":	true,
+					"Materials":	[{
+							"$NodeId":	"Material-fb6c4305-ccd7-4e49-ad2b-1ce7e5b61399",
+							"Solid":	"Soil_Grass_Deep_Full",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-51263dfc-1360-4f8a-8f8c-a7ce7db4eaaa",
+							"Solid":	"Soil_Grass_Dry_Full",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-7caf583b-c208-4015-99ec-851f3ec8acab",
+							"Solid":	"Soil_Gravel_Mossy",
+							"SolidBottomUp":	false
+						}]
+				}
+			},
+			"Medium":	{
+				"$NodeId":	"BlockSet.Pattern-87aa36f6-49c4-47ee-bb8b-83f17ca11cff",
+				"Type":	"BlockSet",
+				"Skip":	false,
+				"BlockSet":	{
+					"$NodeId":	"BlockSet.BlockMask-34ea4d7e-1b6b-438f-866a-6510fd4ba6a5",
+					"Inclusive":	true,
+					"Materials":	[{
+							"$NodeId":	"Material-227ad9c2-d1b0-415d-bc3f-9fdb52b3f874",
+							"Solid":	"Empty",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-e464d3c5-b98c-4242-af76-1ad09076b3fe",
+							"Solid":	"Light_Block",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-021864f5-5451-45cd-a65a-72130d839934",
+							"Solid":	"Rubble_Stone_Mossy",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-8a567ec7-a268-4a21-b3fd-4b69bed12ec2",
+							"Solid":	"Rubble_Stone_Mossy_Medium",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-ef196225-ee29-4eb5-983f-368ce021a965",
+							"Solid":	"Plant_Bush_Jungle",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-f1562189-8610-4148-b899-a1ea10ac935e",
+							"Solid":	"Plant_Grass_Jungle",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-b6f1a1cb-5e15-4e96-bba2-2e2d37e21d22",
+							"Solid":	"Plant_Grass_Wet_Wild",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-5eafb3d5-3332-4f80-b24e-8d84d0eabd61",
+							"Solid":	"Plant_Grass_Gnarled_Tall",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-1b37fd90-4b53-4262-bb91-a1ada83b4e77",
+							"Solid":	"Plant_Moss_Green",
+							"SolidBottomUp":	false
+						}, {
+							"$NodeId":	"Material-7fcc24cb-e92b-4472-b97d-b3a4cac72cf5",
+							"Solid":	"Plant_Moss_Yellow",
+							"SolidBottomUp":	false
+						}]
+				}
+			},
+			"SurfaceRadius":	0.5,
+			"MediumRadius":	2,
+			"SurfaceGap":	0,
+			"MediumGap":	2,
+			"Facings":	["U"],
+			"RequireAllFacings":	false
+		},
+		"Scanner":	{
+			"$NodeId":	"Linear.Scanner-a602ab65-0416-4667-81d7-84a40a1e9eb1",
+			"Type":	"Linear",
+			"Skip":	false,
+			"Axis":	"Y",
+			"AscendingOrder":	false,
+			"Scanner":	{
+				"$NodeId":	"Origin.Scanner-ce061a64-cc2d-4574-b889-245f81a4eef5",
+				"Type":	"Origin",
+				"Skip":	false
+			},
+			"Range":	{
+				"$NodeId":	"Integer.Range-9e05c737-3db7-4121-ab79-d6582002324e",
+				"MinInclusive":	4,
+				"MaxExclusive":	285
+			}
+		}
+	},
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Constant.Assignments-f2a4f331-cf47-49fa-ad65-d4fb6836c8a1":	{
+				"$Position":	{
+					"$x":	8042,
+					"$y":	-370
+				},
+				"$Title":	"[ROOT] Constant Assignments"
+			},
+			"Locator.Prop-96ebc1fd-475c-42a6-a3f7-1c71416cd981":	{
+				"$Position":	{
+					"$x":	8672,
+					"$y":	-368
+				}
+			},
+			"RandomRotator.Prop-80005f5c-4ba5-4b28-9b5d-8f83a1019ccf":	{
+				"$Position":	{
+					"$x":	9524,
+					"$y":	-377
+				}
+			},
+			"Mask.Prop-75ab9972-b379-45f6-a5ec-1a3ef9fdf584":	{
+				"$Position":	{
+					"$x":	11799,
+					"$y":	-354
+				}
+			},
+			"Offset.Prop-dcf3f77e-87d2-4ea1-bf70-db0cb0fb444f":	{
+				"$Position":	{
+					"$x":	13203,
+					"$y":	-425
+				}
+			},
+			"Point3D-15fa49db-c685-4eee-ab01-77a59705afcb":	{
+				"$Position":	{
+					"$x":	13953,
+					"$y":	-560
+				}
+			},
+			"Prefab.Prop-0d1c4f3a-82aa-4c0e-ac27-aa49f32fc6b4":	{
+				"$Position":	{
+					"$x":	14817,
+					"$y":	-395
+				}
+			},
+			"WeightedPath.Prefab.Prop-8d3e6ca3-c9d4-41b1-b988-a1a3f67ff407":	{
+				"$Position":	{
+					"$x":	15737,
+					"$y":	-692
+				}
+			},
+			"WeightedPath.Prefab.Prop-bfd93bc3-ac8d-4a7f-97cc-2073401761c8":	{
+				"$Position":	{
+					"$x":	15744,
+					"$y":	-541
+				}
+			},
+			"WeightedPath.Prefab.Prop-e014c361-0391-40ec-89d0-893d551ead0d":	{
+				"$Position":	{
+					"$x":	15752,
+					"$y":	-340
+				}
+			},
+			"WeightedPath.Prefab.Prop-fe2d2fda-9c0e-4400-97f0-73145552dec9":	{
+				"$Position":	{
+					"$x":	15756,
+					"$y":	-99
+				}
+			},
+			"WeightedPath.Prefab.Prop-02612da3-7ddd-4856-b97f-c90a171315ac":	{
+				"$Position":	{
+					"$x":	15742,
+					"$y":	106
+				}
+			},
+			"WeightedPath.Prefab.Prop-b5ab6fa1-30b8-4ace-b59f-7f63a80c5881":	{
+				"$Position":	{
+					"$x":	15736,
+					"$y":	274
+				}
+			},
+			"WeightedPath.Prefab.Prop-2a792616-75e2-4b30-b046-94c1a3ad0ddf":	{
+				"$Position":	{
+					"$x":	15752,
+					"$y":	466
+				}
+			},
+			"BlockMask-0f64b7ed-3ddf-472a-b6bc-897057ee66dc":	{
+				"$Position":	{
+					"$x":	12438,
+					"$y":	-205
+				}
+			},
+			"BlockSet.BlockMask-d5720e58-9dd8-4dea-ab2e-45a3d7825414":	{
+				"$Position":	{
+					"$x":	13151,
+					"$y":	-18
+				}
+			},
+			"Material-e1a91d98-fa21-4448-855b-20f586501896":	{
+				"$Position":	{
+					"$x":	13755,
+					"$y":	6
+				}
+			},
+			"Material-15435e64-a53e-4432-93a2-ade8fea7ed22":	{
+				"$Position":	{
+					"$x":	13760,
+					"$y":	185
+				}
+			},
+			"Material-f30fdf18-6b22-41e3-8206-2fec50334658":	{
+				"$Position":	{
+					"$x":	13764,
+					"$y":	381
+				}
+			},
+			"Material-c1b9b5c6-58bf-4b12-85e0-c43000466bd6":	{
+				"$Position":	{
+					"$x":	13744,
+					"$y":	577
+				}
+			},
+			"Material-70eb8127-8d92-4612-8d7e-44c6e48382da":	{
+				"$Position":	{
+					"$x":	13737,
+					"$y":	767
+				}
+			},
+			"Material-8a79b92f-76e1-48d2-8119-2b4af8f0e4ef":	{
+				"$Position":	{
+					"$x":	13748,
+					"$y":	970
+				}
+			},
+			"Rule.BlockMask-57ccd8c9-7603-4fbd-b1d9-fd8ddaa14f96":	{
+				"$Position":	{
+					"$x":	13049,
+					"$y":	3055
+				}
+			},
+			"BlockSet.BlockMask-c7d80c2b-cbd2-4ec3-b691-7aa626e86920":	{
+				"$Position":	{
+					"$x":	13369,
+					"$y":	3083
+				}
+			},
+			"Material-c08ee301-8d18-4127-85db-fe10563a3813":	{
+				"$Position":	{
+					"$x":	13871,
+					"$y":	3078
+				}
+			},
+			"Material-850288ce-7f19-4f61-a21e-b45a3e71b7f4":	{
+				"$Position":	{
+					"$x":	13872,
+					"$y":	3259
+				}
+			},
+			"BlockSet.BlockMask-79832dfb-49c0-49d5-ab58-f95fc6230640":	{
+				"$Position":	{
+					"$x":	13369,
+					"$y":	3493
+				}
+			},
+			"Material-e21c0c1b-42cf-4860-9741-39d8a659a524":	{
+				"$Position":	{
+					"$x":	13877,
+					"$y":	3504
+				}
+			},
+			"Material-879480a9-89fb-45b0-956f-16b5cc69707b":	{
+				"$Position":	{
+					"$x":	13878,
+					"$y":	3671
+				}
+			},
+			"Surface.Pattern-af9188e4-c034-4d8f-b8c8-df5afdbd6b60":	{
+				"$Position":	{
+					"$x":	9381,
+					"$y":	113
+				}
+			},
+			"BlockSet.Pattern-86415efe-795d-4b65-99ef-15083110c5c8":	{
+				"$Position":	{
+					"$x":	10057,
+					"$y":	121
+				}
+			},
+			"BlockSet.BlockMask-1d6e06be-1509-4518-a23c-d17de0072b92":	{
+				"$Position":	{
+					"$x":	10728,
+					"$y":	164
+				}
+			},
+			"Material-fb6c4305-ccd7-4e49-ad2b-1ce7e5b61399":	{
+				"$Position":	{
+					"$x":	11250,
+					"$y":	168
+				}
+			},
+			"Material-51263dfc-1360-4f8a-8f8c-a7ce7db4eaaa":	{
+				"$Position":	{
+					"$x":	11249,
+					"$y":	335
+				}
+			},
+			"Material-7caf583b-c208-4015-99ec-851f3ec8acab":	{
+				"$Position":	{
+					"$x":	11267,
+					"$y":	522
+				}
+			},
+			"BlockSet.Pattern-87aa36f6-49c4-47ee-bb8b-83f17ca11cff":	{
+				"$Position":	{
+					"$x":	10068,
+					"$y":	904
+				}
+			},
+			"BlockSet.BlockMask-34ea4d7e-1b6b-438f-866a-6510fd4ba6a5":	{
+				"$Position":	{
+					"$x":	10745,
+					"$y":	916
+				}
+			},
+			"Material-227ad9c2-d1b0-415d-bc3f-9fdb52b3f874":	{
+				"$Position":	{
+					"$x":	11295,
+					"$y":	911
+				}
+			},
+			"Material-e464d3c5-b98c-4242-af76-1ad09076b3fe":	{
+				"$Position":	{
+					"$x":	11294,
+					"$y":	1083
+				}
+			},
+			"Material-021864f5-5451-45cd-a65a-72130d839934":	{
+				"$Position":	{
+					"$x":	11301,
+					"$y":	1464
+				}
+			},
+			"Material-8a567ec7-a268-4a21-b3fd-4b69bed12ec2":	{
+				"$Position":	{
+					"$x":	11295,
+					"$y":	1655
+				}
+			},
+			"Material-ef196225-ee29-4eb5-983f-368ce021a965":	{
+				"$Position":	{
+					"$x":	11297,
+					"$y":	1848
+				}
+			},
+			"Material-f1562189-8610-4148-b899-a1ea10ac935e":	{
+				"$Position":	{
+					"$x":	11299,
+					"$y":	2036
+				}
+			},
+			"Material-b6f1a1cb-5e15-4e96-bba2-2e2d37e21d22":	{
+				"$Position":	{
+					"$x":	11315,
+					"$y":	2216
+				}
+			},
+			"Material-5eafb3d5-3332-4f80-b24e-8d84d0eabd61":	{
+				"$Position":	{
+					"$x":	11312,
+					"$y":	2400
+				}
+			},
+			"Material-1b37fd90-4b53-4262-bb91-a1ada83b4e77":	{
+				"$Position":	{
+					"$x":	11334,
+					"$y":	2603
+				}
+			},
+			"Material-7fcc24cb-e92b-4472-b97d-b3a4cac72cf5":	{
+				"$Position":	{
+					"$x":	11325,
+					"$y":	2827
+				}
+			},
+			"Linear.Scanner-a602ab65-0416-4667-81d7-84a40a1e9eb1":	{
+				"$Position":	{
+					"$x":	9354,
+					"$y":	1326
+				}
+			},
+			"Origin.Scanner-ce061a64-cc2d-4574-b889-245f81a4eef5":	{
+				"$Position":	{
+					"$x":	10023,
+					"$y":	1328
+				}
+			},
+			"Integer.Range-9e05c737-3db7-4121-ab79-d6582002324e":	{
+				"$Position":	{
+					"$x":	10020,
+					"$y":	1527
+				}
+			},
+			"BlockSet.BlockMask-221a6473-45ca-4839-906b-1bfab92af94f":	{
+				"$Position":	{
+					"$x":	15439,
+					"$y":	985
+				}
+			},
+			"Material-71789c91-568a-44aa-ad67-602d97ab1ef8":	{
+				"$Position":	{
+					"$x":	15966,
+					"$y":	996
+				}
+			},
+			"Material-d5fedb80-502d-453c-805a-95b046b5d85c":	{
+				"$Position":	{
+					"$x":	15978,
+					"$y":	1206
+				}
+			},
+			"Material-11680af1-a97b-410c-b1e7-38fc4fc860d8":	{
+				"$Position":	{
+					"$x":	16096,
+					"$y":	1648
+				}
+			},
+			"Material-d69e5673-4cbb-4fad-8a90-ef4156d43628":	{
+				"$Position":	{
+					"$x":	16090,
+					"$y":	1839
+				}
+			},
+			"Material-d1de0cc4-f6ac-4d77-8033-5444200d76b0":	{
+				"$Position":	{
+					"$x":	16092,
+					"$y":	2032
+				}
+			},
+			"Material-46ec8a18-22cb-4b64-a883-fd63399722ec":	{
+				"$Position":	{
+					"$x":	16094,
+					"$y":	2220
+				}
+			},
+			"Material-9f980220-0af0-41bc-942b-a8c59d2a4865":	{
+				"$Position":	{
+					"$x":	16110,
+					"$y":	2400
+				}
+			},
+			"Material-39bfa2e3-9c3c-4c79-9637-b8986b2c6a7f":	{
+				"$Position":	{
+					"$x":	16107,
+					"$y":	2584
+				}
+			},
+			"Material-1f206a6f-69d2-41f8-8352-1000cf7edb9b":	{
+				"$Position":	{
+					"$x":	16129,
+					"$y":	2787
+				}
+			},
+			"Material-2fca64e7-7ec2-4887-b3c2-59f97e19f707":	{
+				"$Position":	{
+					"$x":	16120,
+					"$y":	3011
+				}
+			},
+			"Manual.Prop-1963007f-5bff-426d-aa16-f8a0a54e4ef1":	{
+				"$Position":	{
+					"$x":	8931,
+					"$y":	-1747
+				}
+			},
+			"Block.Manual.Prop-bedb8e5b-5330-4002-ac57-0228d9035667":	{
+				"$Position":	{
+					"$x":	9586,
+					"$y":	-1691
+				}
+			},
+			"Material-7a3511e9-56b4-4ea8-8faf-950aa257b7f3":	{
+				"$Position":	{
+					"$x":	9919,
+					"$y":	-1744
+				}
+			},
+			"Vector3i-e523185b-3c37-4f46-86f3-79c4830164fc":	{
+				"$Position":	{
+					"$x":	9929,
+					"$y":	-1524
+				}
+			},
+			"Material-afa55cd0-3c06-490e-a746-342c5762e682":	{
+				"$Position":	{
+					"$x":	13789,
+					"$y":	1444
+				}
+			},
+			"Material-ecbfff44-45b5-4a52-87e3-fe5b8d62a417":	{
+				"$Position":	{
+					"$x":	13773,
+					"$y":	1830
+				}
+			},
+			"Material-61e1e0c2-8f55-4896-bede-b360cf2bca14":	{
+				"$Position":	{
+					"$x":	13787,
+					"$y":	2019
+				}
+			},
+			"Material-e9f498ba-116f-42a1-ac5f-904a453d5d2e":	{
+				"$Position":	{
+					"$x":	13792,
+					"$y":	1625
+				}
+			},
+			"Material-c107ea18-aef0-4dcb-b55b-ad4ddc84a3ff":	{
+				"$Position":	{
+					"$x":	13780,
+					"$y":	2386
+				}
+			},
+			"Material-4042af19-ac62-44bf-baed-0aa2d4458082":	{
+				"$Position":	{
+					"$x":	13802,
+					"$y":	2221
+				}
+			},
+			"Material-dd1ba256-f235-4e82-b982-3c8fa350827d":	{
+				"$Position":	{
+					"$x":	13780,
+					"$y":	2567
+				}
+			}
+		},
+		"$FloatingNodes":	[{
+				"$NodeId":	"BlockSet.BlockMask-221a6473-45ca-4839-906b-1bfab92af94f",
+				"Inclusive":	false,
+				"Materials":	[{
+						"$NodeId":	"Material-71789c91-568a-44aa-ad67-602d97ab1ef8",
+						"Solid":	"Empty",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-d5fedb80-502d-453c-805a-95b046b5d85c",
+						"Solid":	"Light_Block",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-11680af1-a97b-410c-b1e7-38fc4fc860d8",
+						"Solid":	"Rubble_Stone_Mossy",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-d69e5673-4cbb-4fad-8a90-ef4156d43628",
+						"Solid":	"Rubble_Stone_Mossy_Medium",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-d1de0cc4-f6ac-4d77-8033-5444200d76b0",
+						"Solid":	"Plant_Bush_Jungle",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-46ec8a18-22cb-4b64-a883-fd63399722ec",
+						"Solid":	"Plant_Grass_Jungle",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-9f980220-0af0-41bc-942b-a8c59d2a4865",
+						"Solid":	"Plant_Grass_Wet_Wild",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-39bfa2e3-9c3c-4c79-9637-b8986b2c6a7f",
+						"Solid":	"Plant_Grass_Gnarled_Tall",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-1f206a6f-69d2-41f8-8352-1000cf7edb9b",
+						"Solid":	"Plant_Moss_Green",
+						"SolidBottomUp":	false
+					}, {
+						"$NodeId":	"Material-2fca64e7-7ec2-4887-b3c2-59f97e19f707",
+						"Solid":	"Plant_Moss_Yellow",
+						"SolidBottomUp":	false
+					}]
+			}, {
+				"$NodeId":	"Manual.Prop-1963007f-5bff-426d-aa16-f8a0a54e4ef1",
+				"Type":	"Manual",
+				"Skip":	false,
+				"Blocks":	[{
+						"$NodeId":	"Block.Manual.Prop-bedb8e5b-5330-4002-ac57-0228d9035667",
+						"Material":	{
+							"$NodeId":	"Material-7a3511e9-56b4-4ea8-8faf-950aa257b7f3",
+							"Solid":	"Metal_Bronze",
+							"SolidBottomUp":	false
+						},
+						"Position":	{
+							"$NodeId":	"Vector3i-e523185b-3c37-4f46-86f3-79c4830164fc",
+							"X":	0,
+							"Y":	0,
+							"Z":	0
+						}
+					}]
+			}],
+		"$Links":	{
+		},
+		"$Groups":	[{
+				"$Position":	{
+					"$x":	11227.6875,
+					"$y":	1374.8125
+				},
+				"$width":	1231.25,
+				"$height":	1702.5625,
+				"$name":	"Small Props"
+			}, {
+				"$Position":	{
+					"$x":	16023.9375,
+					"$y":	1560.375
+				},
+				"$width":	1231.25,
+				"$height":	1702.5625,
+				"$name":	"Small Props"
+			}, {
+				"$Position":	{
+					"$x":	13680,
+					"$y":	-74.5
+				},
+				"$width":	1165.875,
+				"$height":	1255,
+				"$name":	"Big Mushroom Blocks"
+			}, {
+				"$Position":	{
+					"$x":	13659.8125,
+					"$y":	1339.5625
+				},
+				"$width":	1278.75,
+				"$height":	1470.1875,
+				"$name":	"Intersecting Trees"
+			}],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Assignments"
+	}
+}

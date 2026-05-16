@@ -1,0 +1,46 @@
+{
+  "TranslationProperties": {
+    "Name": "Underside Portal",
+    "Description": ""
+  },
+  "BlockType": {
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "HubPortal",
+            "WorldName": "Underside_World",
+            "InstanceTemplate": "Underside"
+          }
+        ]
+      }
+    },
+    "Textures": [
+      {
+        "All": "BlockTextures/Cloth_Purple.png"
+      }
+    ],
+    "Light": {
+      "Color": "#63b"
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "Parent": "Wormhole_Portal_Block"
+}

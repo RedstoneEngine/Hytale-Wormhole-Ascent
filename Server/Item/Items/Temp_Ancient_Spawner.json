@@ -1,0 +1,68 @@
+{
+  "TranslationProperties": {
+    "Name": "Ancient Spawner",
+    "Description": "Used to bypass NPC Spawning bug"
+  },
+  "Icon": "Icons/ItemsGenerated/Editor_Empty.png",
+  "Categories": [
+    "Tool.TechnicalBlocks"
+  ],
+  "BlockType": {
+    "Textures": [
+      {
+        "All": "BlockTextures/Editor_Empty.png"
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Unbreakable"
+      },
+      "Soft": {
+        "DropList": "Empty"
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "InteractionHitboxType": "Block_Empty",
+    "HitboxType": "Block_Empty",
+    "DrawType": "GizmoCube",
+    "PlacementSettings": {
+      "AllowBreakReplace": true
+    },
+    "Opacity": "Transparent",
+    "BlockEntity": {
+      "Components": {
+        "SpawnMarkerBlock": {
+          "Config": {
+            "SpawnMarker": "Ancient_Danger"
+          }
+        }
+      }
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Technical",
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

@@ -1,0 +1,140 @@
+{
+  "Type": "NoiseRange",
+  "DefaultBiome": "AncientWebbing",
+  "DefaultTransitionDistance": 2,
+  "MaxBiomeEdgeDistance": 2,
+  "Density": {
+    "Type": "Constant"
+  },
+  "SpawnPositions": {
+    "Type": "Imported",
+    "Name": "Spawns_AncientWebbing"
+  },
+  "Framework": [
+    {
+      "Type": "Positions",
+      "Entries": [
+        {
+          "Name": "Spawns_AncientWebbing",
+          "Positions": {
+            "Type": "FieldFunction",
+            "Delimiters": [
+              {
+                "Min": 20,
+                "Max": 22
+              }
+            ],
+            "FieldFunction": {
+              "Type": "YOverride",
+              "Inputs": [
+                {
+                  "Type": "Distance",
+                  "Curve": {
+                    "Type": "Manual",
+                    "Points": [
+                      {},
+                      {
+                        "In": 100,
+                        "Out": 100
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "Positions": {
+              "Type": "Bound",
+              "Bounds": {
+                "PointA": {
+                  "X": -30,
+                  "Z": -30
+                },
+                "PointB": {
+                  "X": 30,
+                  "Y": 15,
+                  "Z": 30
+                }
+              },
+              "Positions": {
+                "Type": "Mesh2D",
+                "PointGenerator": {
+                  "Type": "Mesh",
+                  "ScaleX": 5,
+                  "ScaleY": 5,
+                  "ScaleZ": 5,
+                  "Jitter": 0.4
+                },
+                "PointsY": 10
+              }
+            },
+            "ExportAs": "Spawns_AncientWebbing"
+          }
+        },
+        {
+          "Name": "Spawns_AncientWebbing_Static",
+          "Positions": {
+            "Type": "List",
+            "ExportAs": "Spawns_AncientWebbing_Static",
+            "Positions": [
+              {
+                "X": 25,
+                "Y": 7
+              },
+              {
+                "X": 18,
+                "Y": 7,
+                "Z": 18
+              },
+              {
+                "X": 0,
+                "Y": 7,
+                "Z": 25
+              },
+              {
+                "X": -18,
+                "Z": 18,
+                "Y": 7
+              },
+              {
+                "X": -25,
+                "Y": 7
+              },
+              {
+                "X": -18,
+                "Z": -18,
+                "Y": 7
+              },
+              {
+                "X": 0,
+                "Y": 7,
+                "Z": -25
+              },
+              {
+                "Z": -18,
+                "X": 18,
+                "Y": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base",
+          "Value": 100
+        },
+        {
+          "Name": "Top",
+          "Value": 319
+        },
+        {
+          "Name": "Bottom",
+          "Value": 0
+        }
+      ]
+    }
+  ]
+}

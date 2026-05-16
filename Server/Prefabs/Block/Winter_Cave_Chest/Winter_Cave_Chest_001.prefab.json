@@ -1,0 +1,29 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 4,
+  "anchorY": 8,
+  "anchorZ": -1,
+  "blocks": [
+    {
+      "x": 4,
+      "y": 8,
+      "z": -1,
+      "name": "Block_Spawner_Block",
+      "components": {
+        "Components": {
+          "PlacedByInteraction": {
+            "WhoPlacedUuid": {
+              "$binary": "zztmg5obQFi/JqAVIB+pAQ==",
+              "$type": "04"
+            }
+          },
+          "BlockSpawner": {
+            "BlockSpawnerId": "Winter_Cave_Wood"
+          }
+        }
+      },
+      "rotation": 2
+    }
+  ]
+}

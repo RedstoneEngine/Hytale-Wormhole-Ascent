@@ -1,0 +1,53 @@
+{
+  "TranslationProperties": {
+    "Name": "Portal_Parent",
+    "Description": "All Portals Inherit from here"
+  },
+  "Icon": "Icons/ItemsGenerated/Editor_Empty.png",
+  "Categories": [
+    "Blocks.Portals"
+  ],
+  "BlockType": {
+    "CubeShadingMode": "Reflective",
+    "Textures": [
+      {
+        "All": "BlockTextures/Cloth_White.png"
+      }
+    ],
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Unbreakable"
+      }
+    },
+    "Support": {
+      "Down": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "Material": "Solid",
+    "RequiresAlphaBlending": true,
+    "Opacity": "Cutout"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Technical",
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

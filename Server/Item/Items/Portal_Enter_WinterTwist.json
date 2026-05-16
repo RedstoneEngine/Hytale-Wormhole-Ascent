@@ -1,0 +1,41 @@
+{
+  "TranslationProperties": {
+    "Name": "WinterTwist Portal",
+    "Description": ""
+  },
+  "BlockType": {
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "HubPortal",
+            "WorldName": "WinterTwist_World",
+            "InstanceTemplate": "WinterTwist"
+          }
+        ]
+      }
+    },
+    "Light": {
+      "Color": "#999"
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "Parent": "Wormhole_Portal_Block"
+}

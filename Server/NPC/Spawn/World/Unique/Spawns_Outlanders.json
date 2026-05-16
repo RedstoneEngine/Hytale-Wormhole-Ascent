@@ -1,0 +1,18 @@
+{
+  "Environments": [
+    "Env_Wormhole_Winter",
+    "Env_Wormhole_Volcano_Bottom"
+  ],
+  "NPCs": [
+    {
+      "Id": "Outlander_Stalker",
+      "Weight": 5,
+      "SpawnBlockSet": "Outlander_Ground"
+    },
+    {
+      "Id": "Outlander_Hunter",
+      "Weight": 3,
+      "SpawnBlockSet": "Outlander_Ground"
+    }
+  ]
+}

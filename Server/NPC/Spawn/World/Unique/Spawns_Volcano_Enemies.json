@@ -1,0 +1,18 @@
+{
+  "Environments": [
+    "Env_Wormhole_Volcano_Upper",
+    "Env_Wormhole_Volcano_Bottom"
+  ],
+  "NPCs": [
+    {
+      "Id": "Spark_Living",
+      "Weight": 3,
+      "SpawnBlockSet": "Volcano_All"
+    },
+    {
+      "Id": "Toad_Rhino_Magma",
+      "Weight": 0.25,
+      "SpawnBlockSet": "Volcano_All"
+    }
+  ]
+}

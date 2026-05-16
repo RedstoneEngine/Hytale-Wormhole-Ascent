@@ -1,0 +1,29 @@
+{
+  "TranslationProperties": {
+    "Name": "Light Block Dim"
+  },
+  "Icon": "Icons/ItemsGenerated/Editor_Empty.png",
+  "BlockType": {
+    "Light": {
+      "Color": "#333"
+    }
+  },
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.35,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "Parent": "Light_Block"
+}

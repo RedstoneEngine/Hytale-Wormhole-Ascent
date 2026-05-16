@@ -1,0 +1,13 @@
+{
+  "Conditions": {
+    "EnvironmentIds": [
+      "Env_Wormhole_Volcano",
+      "Env_Wormhole_Volcano_Bottom",
+      "Env_Wormhole_Volcano_Upper"
+    ]
+  },
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Cave",
+    "IsInstant": false
+  }
+}

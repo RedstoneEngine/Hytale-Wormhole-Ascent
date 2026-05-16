@@ -1,0 +1,12 @@
+{
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Forest",
+    "IsInstant": false
+  },
+  "Conditions": {
+    "EnvironmentIds": [
+      "Env_Wormhole_Ancient",
+      "Env_Wormhole_Ancient_Ground"
+    ]
+  }
+}

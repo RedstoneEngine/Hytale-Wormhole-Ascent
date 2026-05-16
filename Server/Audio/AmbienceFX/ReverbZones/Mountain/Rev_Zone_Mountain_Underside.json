@@ -1,0 +1,12 @@
+{
+  "SoundEffect": {
+    "ReverbEffectId": "Rev_Mountain",
+    "IsInstant": false
+  },
+  "Conditions": {
+    "EnvironmentIds": [
+      "Env_Wormhole_Underside"
+    ]
+  },
+  "Priority": 10
+}
