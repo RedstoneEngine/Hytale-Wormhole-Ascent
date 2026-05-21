@@ -1801,6 +1801,12 @@
 					"$y":	-12913
 				}
 			},
+			"Exported.Density-5be3de2a-bb6c-4259-99f3-121754ac2cf3":	{
+				"$Position":	{
+					"$x":	1216,
+					"$y":	-12493
+				}
+			},
 			"YOverride.Density-ccec37b3-445c-44ea-b1c7-87326d98a160":	{
 				"$Position":	{
 					"$x":	1904,
@@ -3485,12 +3491,6 @@
 				"$Position":	{
 					"$x":	2865,
 					"$y":	-14501
-				}
-			},
-			"Exported.Density-5be3de2a-bb6c-4259-99f3-121754ac2cf3":	{
-				"$Position":	{
-					"$x":	1216,
-					"$y":	-12493
 				}
 			}
 		},
