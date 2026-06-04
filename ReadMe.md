@@ -1,4 +1,4 @@
---Works for both Release 4 and Pre-Release for Update 5, Preference on Pre-Release--
+--Updated for Update 5!--
 
 This is both a test of the WorldGenV2 tools as well as a fun and chaotic minigame to play with friends!
 
